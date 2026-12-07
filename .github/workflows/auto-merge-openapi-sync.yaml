@@ -1,8 +1,6 @@
 name: Auto-merge OpenAPI sync PRs
 
 on:
-  # Same-repo migrate-* PRs only. GitHub blocks pull_request_target on public
-  # repositories unless an Actions event policy explicitly allows it (enforced 2026-12-02).
   pull_request:
     types: [opened, synchronize, reopened]
 
