@@ -27,10 +27,10 @@ paths:
           in: header
           required: false
           schema:
-            description: ID of team to run requests as (optional parameter).
+            description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
             title: X-Friendli-Team
             type: string
-          description: ID of team to run requests as (optional parameter).
+          description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
       requestBody:
         required: true
         content:
@@ -48,7 +48,7 @@ paths:
                 Example:
                   value:
                     id: chatcmpl-4b71d12c86d94e719c7e3984a7bb7941
-                    model: zai-org/GLM-5.3
+                    model: zai-org/GLM-5.4
                     object: chat.completion
                     choices:
                       - index: 0
@@ -105,7 +105,7 @@ paths:
           See available models at [this pricing table](/guides/model-apis/pricing).
 
           To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API Key.
+          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
 
           <Tip>You can explore examples on the [Friendli Model APIs](https://friendli.ai/get-started/model-apis) playground and adjust settings with just a few clicks.</Tip>
   /serverless/v1/responses:
@@ -122,10 +122,10 @@ paths:
           in: header
           required: false
           schema:
-            description: ID of team to run requests as (optional parameter).
+            description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
             title: X-Friendli-Team
             type: string
-          description: ID of team to run requests as (optional parameter).
+          description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
       requestBody:
         required: true
         content:
@@ -162,7 +162,7 @@ paths:
                       output_tokens_details:
                         reasoning_tokens: 0
                       total_tokens: 20
-                    model: zai-org/GLM-5.3
+                    model: zai-org/GLM-5.4
             text/event-stream:
               schema:
                 $ref: '#/components/schemas/ResponsesStream'
@@ -193,7 +193,7 @@ paths:
                     data: {"type":"response.output_item.done","output_index":0,"item":{"type":"message","id":"msg_4b71d12c86d94e719c7e3984a7bb7941","status":"completed","role":"assistant","content":[{"type":"output_text","text":"Hello there, how may I assist you today?"}]},"sequence_number":10}
 
                     event: response.completed
-                    data: {"type":"response.completed","response":{"id":"resp_4b71d12c86d94e719c7e3984a7bb7941","object":"response","created_at":1735722153,"status":"completed","output":[{"type":"message","id":"msg_4b71d12c86d94e719c7e3984a7bb7941","status":"completed","role":"assistant","content":[{"type":"output_text","text":"Hello there, how may I assist you today?"}]}],"usage":{"input_tokens":9,"input_tokens_details":{"cached_tokens":0},"output_tokens":11,"output_tokens_details":{"reasoning_tokens":0},"total_tokens":20},"model":"zai-org/GLM-5.3"},"sequence_number":11}
+                    data: {"type":"response.completed","response":{"id":"resp_4b71d12c86d94e719c7e3984a7bb7941","object":"response","created_at":1735722153,"status":"completed","output":[{"type":"message","id":"msg_4b71d12c86d94e719c7e3984a7bb7941","status":"completed","role":"assistant","content":[{"type":"output_text","text":"Hello there, how may I assist you today?"}]}],"usage":{"input_tokens":9,"input_tokens_details":{"cached_tokens":0},"output_tokens":11,"output_tokens_details":{"reasoning_tokens":0},"total_tokens":20},"model":"zai-org/GLM-5.4"},"sequence_number":11}
         '422':
           description: Unprocessable Entity
       x-speakeasy-name-override: responses
@@ -216,7 +216,7 @@ paths:
           </Note>
 
           To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API Key.
+          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
 
           <Info>
           This API is currently in **Beta**.
@@ -242,10 +242,10 @@ paths:
           in: header
           required: false
           schema:
-            description: ID of team to run requests as (optional parameter).
+            description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
             title: X-Friendli-Team
             type: string
-          description: ID of team to run requests as (optional parameter).
+          description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
       requestBody:
         required: true
         content:
@@ -273,7 +273,7 @@ paths:
                       input_tokens: 17
                       output_tokens: 14
                       cache_read_input_tokens: 0
-                    model: zai-org/GLM-5.3
+                    model: zai-org/GLM-5.4
             text/event-stream:
               schema:
                 $ref: '#/components/schemas/MessagesStream'
@@ -337,7 +337,7 @@ paths:
           </Note>
 
           To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API Key.
+          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
 
           <Warning>Server-side tools are not supported in the Messages API. In `tools`, only custom/client function tools are used; non-`custom` tool types are ignored.</Warning>
 
@@ -365,10 +365,10 @@ paths:
           in: header
           required: false
           schema:
-            description: ID of team to run requests as (optional parameter).
+            description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
             title: X-Friendli-Team
             type: string
-          description: ID of team to run requests as (optional parameter).
+          description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
       requestBody:
         required: true
         content:
@@ -406,7 +406,7 @@ paths:
           See available models at [this pricing table](/guides/model-apis/pricing).
 
           To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API Key.
+          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
   /serverless/v1/completions:
     post:
       tags:
@@ -421,10 +421,10 @@ paths:
           in: header
           required: false
           schema:
-            description: ID of team to run requests as (optional parameter).
+            description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
             title: X-Friendli-Team
             type: string
-          description: ID of team to run requests as (optional parameter).
+          description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
       requestBody:
         required: true
         content:
@@ -442,7 +442,7 @@ paths:
                 Example:
                   value:
                     id: cmpl-26a1e10db8544bc3adb488d2d205288b
-                    model: zai-org/GLM-5.3
+                    model: zai-org/GLM-5.4
                     object: text_completion
                     choices:
                       - index: 0
@@ -495,7 +495,7 @@ paths:
           See available models at [this pricing table](/guides/model-apis/pricing).
 
           To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API Key.
+          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
 
           <Tip>You can explore examples on the [Friendli Model APIs](https://friendli.ai/get-started/model-apis) playground and adjust settings with just a few clicks.</Tip>
   /serverless/v1/audio/transcriptions:
@@ -512,10 +512,10 @@ paths:
           in: header
           required: false
           schema:
-            description: ID of team to run requests as (optional parameter).
+            description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
             title: X-Friendli-Team
             type: string
-          description: ID of team to run requests as (optional parameter).
+          description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
       requestBody:
         required: true
         content:
@@ -579,7 +579,7 @@ paths:
           See available models at [this pricing table](/guides/model-apis/pricing).
 
           To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API Key.
+          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
 
           <Tip>You can explore examples on the [Friendli Model APIs](https://friendli.ai/get-started/model-apis) playground and adjust settings with just a few clicks.</Tip>
   /serverless/v1/tokenize:
@@ -596,10 +596,10 @@ paths:
           in: header
           required: false
           schema:
-            description: ID of team to run requests as (optional parameter).
+            description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
             title: X-Friendli-Team
             type: string
-          description: ID of team to run requests as (optional parameter).
+          description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
       requestBody:
         required: true
         content:
@@ -639,7 +639,7 @@ paths:
           Convert text input into token IDs.
 
           To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API Key.
+          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
   /serverless/v1/detokenize:
     post:
       tags:
@@ -654,10 +654,10 @@ paths:
           in: header
           required: false
           schema:
-            description: ID of team to run requests as (optional parameter).
+            description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
             title: X-Friendli-Team
             type: string
-          description: ID of team to run requests as (optional parameter).
+          description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
       requestBody:
         required: true
         content:
@@ -690,112 +690,7 @@ paths:
           Convert a list of token IDs back into text.
 
           To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API Key.
-  /serverless/tools/v1/chat/completions:
-    post:
-      tags:
-        - Serverless.ToolAssistedChat
-      summary: Tool assisted chat completions
-      description: Generate a model response from a list of messages comprising a conversation. Compatible with the OpenAI Chat Completions API, with support for streaming, tool calls, and structured outputs. Additionally, the model can utilize built-in tools for tool calls, enhancing its capability to provide more comprehensive and actionable responses.
-      operationId: serverlessToolAssistedChatComplete
-      security:
-        - token: []
-      parameters:
-        - name: X-Friendli-Team
-          in: header
-          required: false
-          schema:
-            description: ID of team to run requests as (optional parameter).
-            title: X-Friendli-Team
-            type: string
-          description: ID of team to run requests as (optional parameter).
-      requestBody:
-        required: true
-        content:
-          application/json:
-            schema:
-              $ref: '#/components/schemas/ServerlessToolAssistedChatCompletionBody'
-      responses:
-        '200':
-          description: Tool-assisted chat completion, or an SSE stream when `stream` is true.
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/ServerlessToolAssistedChatCompleteSuccess'
-              examples:
-                Example:
-                  value:
-                    id: chatcmpl-4b71d12c86d94e719c7e3984a7bb7941
-                    model: zai-org/GLM-5.3
-                    object: chat.completion
-                    choices:
-                      - index: 0
-                        message:
-                          role: assistant
-                          content: The result is 9.
-                        finish_reason: stop
-                    usage:
-                      prompt_tokens: 9
-                      completion_tokens: 11
-                      total_tokens: 20
-                    created: 1735722153
-            text/event-stream:
-              schema:
-                $ref: '#/components/schemas/StreamedToolAssistedChatEvent'
-              examples:
-                Example:
-                  value: |
-                    event: tool_status
-                    data: {"tool_call_id":"call_3QrfStXSU6fGdOGPcETocIAq","name":"math:calculator","status":"STARTED","parameters":[{"name":"expression","value":"150 * 1.60934"}],"result":null,"files":null,"message":null,"error":null,"usage":null,"timestamp":1726277121}
-
-                    event: tool_status
-                    data: {"tool_call_id":"call_3QrfStXSU6fGdOGPcETocIAq","name":"math:calculator","status":"ENDED","parameters":[{"name":"expression","value":"150 * 1.60934"}],"result":"241.401","files":null,"message":null,"error":null,"usage":null,"timestamp":1726277121}
-
-                    data: {"id":"chatcmpl-4b71d12c86d94e719c7e3984a7bb7941","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"role":"assistant","content":"To"},"finish_reason":null,"logprobs":null}],"created":1726277121}
-
-                    ...
-
-                    data: {"id":"chatcmpl-4b71d12c86d94e719c7e3984a7bb7941","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"role":"assistant","content":"."},"finish_reason":null,"logprobs":null}],"created":1726277121}
-
-                    data: {"id":"chatcmpl-4b71d12c86d94e719c7e3984a7bb7941","object":"chat.completion.chunk","choices":[{"index":0,"delta":{},"finish_reason":"stop","logprobs":null}],"created":1726277121}
-
-                    data: [DONE]
-              x-speakeasy-sse-sentinel: '[DONE]'
-        '422':
-          description: Unprocessable Entity
-      x-speakeasy-name-override: complete
-      x-speakeasy-ignore: true
-      x-mint:
-        metadata:
-          title: Model APIs Tool Assisted Chat Completions
-          sidebarTitle: Tool Assisted Chat Completions
-          og:title: Model APIs Tool Assisted Chat Completions
-          description: Generate a model response from a list of messages comprising a conversation. Compatible with the OpenAI Chat Completions API, with support for streaming, tool calls, and structured outputs. Additionally, the model can utilize built-in tools for tool calls, enhancing its capability to provide more comprehensive and actionable responses.
-          og:description: Generate a model response from a list of messages comprising a conversation. Compatible with the OpenAI Chat Completions API, with support for streaming, tool calls, and structured outputs. Additionally, the model can utilize built-in tools for tool calls, enhancing its capability to provide more comprehensive and actionable responses.
-          tag: Beta
-        href: /openapi/model-apis/tool-assisted-chat-completions
-        content: |-
-          Generate a model response from a list of messages comprising a conversation. Compatible with the OpenAI Chat Completions API, with support for streaming, tool calls, and structured outputs. Additionally, the model can utilize built-in tools for tool calls, enhancing its capability to provide more comprehensive and actionable responses.
-
-          See available models at [this pricing table](/guides/model-apis/pricing).
-
-          To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API Key.
-
-          <Tip>You can explore examples on the [Friendli Model APIs](https://friendli.ai/get-started/model-apis) playground and adjust settings with just a few clicks.</Tip>
-
-          <Warning>Tool assisted chat completions does not fully support parallel tool calls now.</Warning>
-
-          <Info>
-          This API is currently in **Beta**.
-          While we strive to provide a stable and reliable experience, this feature is still under active development.
-          As a result, you may encounter unexpected behavior or limitations.
-          We encourage you to provide feedback to help us improve the feature before its official release.
-
-          - [Feature request & feedback](mailto:support@friendli.ai)
-          - [Contact support](mailto:support@friendli.ai)
-
-          </Info>
+          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
   /dedicated/v1/chat/completions:
     post:
       tags:
@@ -810,10 +705,10 @@ paths:
           in: header
           required: false
           schema:
-            description: ID of team to run requests as (optional parameter).
+            description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
             title: X-Friendli-Team
             type: string
-          description: ID of team to run requests as (optional parameter).
+          description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
       requestBody:
         required: true
         content:
@@ -877,7 +772,7 @@ paths:
           Generate a model response from a list of messages comprising a conversation. Compatible with the OpenAI Chat Completions API, with support for streaming, tool calls, and structured outputs.
 
           To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API Key.
+          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
   /dedicated/v1/responses:
     post:
       tags:
@@ -892,10 +787,10 @@ paths:
           in: header
           required: false
           schema:
-            description: ID of team to run requests as (optional parameter).
+            description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
             title: X-Friendli-Team
             type: string
-          description: ID of team to run requests as (optional parameter).
+          description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
       requestBody:
         required: true
         content:
@@ -980,7 +875,7 @@ paths:
           Generate a model response from text or image inputs. Follows the OpenAI Responses API format, with support for streaming, function and custom tool calls, structured outputs, and reasoning controls.
 
           To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API Key.
+          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
 
           <Info>
           This API is currently in **Beta**.
@@ -1006,10 +901,10 @@ paths:
           in: header
           required: false
           schema:
-            description: ID of team to run requests as (optional parameter).
+            description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
             title: X-Friendli-Team
             type: string
-          description: ID of team to run requests as (optional parameter).
+          description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
       requestBody:
         required: true
         content:
@@ -1045,7 +940,7 @@ paths:
           Render a list of chat messages into the prompt text sent to the model.
 
           To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API Key.
+          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
   /dedicated/v1/messages:
     post:
       tags:
@@ -1060,10 +955,10 @@ paths:
           in: header
           required: false
           schema:
-            description: ID of team to run requests as (optional parameter).
+            description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
             title: X-Friendli-Team
             type: string
-          description: ID of team to run requests as (optional parameter).
+          description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
       requestBody:
         required: true
         content:
@@ -1146,7 +1041,7 @@ paths:
           Generate a model response from a conversation using the Anthropic Messages API format. Supports streaming, function tool calls, and extended thinking.
 
           To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API Key.
+          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
 
           <Warning>Server-side tools are not supported in the Messages API. In `tools`, only custom/client function tools are used; non-`custom` tool types are ignored.</Warning>
 
@@ -1174,10 +1069,10 @@ paths:
           in: header
           required: false
           schema:
-            description: ID of team to run requests as (optional parameter).
+            description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
             title: X-Friendli-Team
             type: string
-          description: ID of team to run requests as (optional parameter).
+          description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
       requestBody:
         required: true
         content:
@@ -1246,7 +1141,7 @@ paths:
           Generate a text completion from a prompt or token sequence. Supports streaming and configurable generation parameters.
 
           To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API Key.
+          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
   /dedicated/v1/embeddings:
     post:
       tags:
@@ -1261,10 +1156,10 @@ paths:
           in: header
           required: false
           schema:
-            description: ID of team to run requests as (optional parameter).
+            description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
             title: X-Friendli-Team
             type: string
-          description: ID of team to run requests as (optional parameter).
+          description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
       requestBody:
         required: true
         content:
@@ -1311,7 +1206,7 @@ paths:
           Generate an embedding vector from input text or token sequence.
 
           To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API Key.
+          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
   /dedicated/v1/tokenize:
     post:
       tags:
@@ -1326,10 +1221,10 @@ paths:
           in: header
           required: false
           schema:
-            description: ID of team to run requests as (optional parameter).
+            description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
             title: X-Friendli-Team
             type: string
-          description: ID of team to run requests as (optional parameter).
+          description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
       requestBody:
         required: true
         content:
@@ -1369,7 +1264,7 @@ paths:
           Convert text input into token IDs.
 
           To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API Key.
+          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
   /dedicated/v1/detokenize:
     post:
       tags:
@@ -1384,10 +1279,10 @@ paths:
           in: header
           required: false
           schema:
-            description: ID of team to run requests as (optional parameter).
+            description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
             title: X-Friendli-Team
             type: string
-          description: ID of team to run requests as (optional parameter).
+          description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
       requestBody:
         required: true
         content:
@@ -1420,7 +1315,7 @@ paths:
           Convert a list of token IDs back into text.
 
           To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API Key.
+          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
   /dedicated/v1/images/generations:
     post:
       tags:
@@ -1435,10 +1330,10 @@ paths:
           in: header
           required: false
           schema:
-            description: ID of team to run requests as (optional parameter).
+            description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
             title: X-Friendli-Team
             type: string
-          description: ID of team to run requests as (optional parameter).
+          description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
       requestBody:
         required: true
         content:
@@ -1474,7 +1369,7 @@ paths:
           Generate an image from a text prompt.
 
           To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API Key.
+          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
   /dedicated/v1/images/edits:
     post:
       tags:
@@ -1489,10 +1384,10 @@ paths:
           in: header
           required: false
           schema:
-            description: ID of team to run requests as (optional parameter).
+            description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
             title: X-Friendli-Team
             type: string
-          description: ID of team to run requests as (optional parameter).
+          description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
       requestBody:
         required: true
         content:
@@ -1528,7 +1423,7 @@ paths:
           Edit an image based on a text prompt.
 
           To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API Key.
+          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
   /dedicated/v1/audio/transcriptions:
     post:
       tags:
@@ -1543,10 +1438,10 @@ paths:
           in: header
           required: false
           schema:
-            description: ID of team to run requests as (optional parameter).
+            description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
             title: X-Friendli-Team
             type: string
-          description: ID of team to run requests as (optional parameter).
+          description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
       requestBody:
         required: true
         content:
@@ -1605,7 +1500,7 @@ paths:
           Transcribe an audio file into text.
 
           To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API Key.
+          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
   /dedicated/classify:
     post:
       tags:
@@ -1620,10 +1515,10 @@ paths:
           in: header
           required: false
           schema:
-            description: ID of team to run requests as (optional parameter).
+            description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
             title: X-Friendli-Team
             type: string
-          description: ID of team to run requests as (optional parameter).
+          description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
       requestBody:
         required: true
         content:
@@ -1666,7 +1561,7 @@ paths:
           Classify text input into categories with per-class probabilities.
 
           To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API Key.
+          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
   /v1/chat/completions:
     post:
       tags:
@@ -1870,7 +1765,7 @@ paths:
                       input_tokens: 17
                       output_tokens: 14
                       cache_read_input_tokens: 0
-                    model: zai-org/GLM-5.3
+                    model: zai-org/GLM-5.4
             text/event-stream:
               schema:
                 $ref: '#/components/schemas/MessagesStream'
@@ -2296,10 +2191,10 @@ paths:
           in: header
           required: false
           schema:
-            description: ID of team to run requests as (optional parameter).
+            description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
             title: X-Friendli-Team
             type: string
-          description: ID of team to run requests as (optional parameter).
+          description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
       requestBody:
         required: true
         content:
@@ -2424,10 +2319,10 @@ paths:
           in: header
           required: false
           schema:
-            description: ID of team to run requests as (optional parameter).
+            description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
             title: X-Friendli-Team
             type: string
-          description: ID of team to run requests as (optional parameter).
+          description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
       requestBody:
         required: true
         content:
@@ -2469,7 +2364,7 @@ paths:
           Create an endpoint from Weights & Biases artifact.
 
           To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API Key.
+          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
   /dedicated/beta/endpoint:
     post:
       tags:
@@ -2484,10 +2379,10 @@ paths:
           in: header
           required: false
           schema:
-            description: ID of team to run requests as (optional parameter).
+            description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
             title: X-Friendli-Team
             type: string
-          description: ID of team to run requests as (optional parameter).
+          description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
       requestBody:
         required: true
         content:
@@ -2529,7 +2424,7 @@ paths:
           Create a Dedicated Endpoint deployment for a Hugging Face or uploaded model.
 
           To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API Key.
+          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
 
           <Info>
           This API is currently in **Beta**.
@@ -2583,10 +2478,10 @@ paths:
           in: header
           required: false
           schema:
-            description: ID of team to run requests as (optional parameter).
+            description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
             title: X-Friendli-Team
             type: string
-          description: ID of team to run requests as (optional parameter).
+          description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
       responses:
         '200':
           description: Successfully listed endpoints.
@@ -2624,7 +2519,7 @@ paths:
           List Dedicated Endpoint deployments.
 
           To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API Key.
+          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
 
           <Info>
           This API is currently in **Beta**.
@@ -2658,10 +2553,10 @@ paths:
           in: header
           required: false
           schema:
-            description: ID of team to run requests as (optional parameter).
+            description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
             title: X-Friendli-Team
             type: string
-          description: ID of team to run requests as (optional parameter).
+          description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
       responses:
         '200':
           description: Successfully retrieved the endpoint specification.
@@ -2708,7 +2603,7 @@ paths:
           Given an endpoint ID, return its specification.
 
           To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API Key.
+          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
 
           <Info>
           This API is currently in **Beta**.
@@ -2741,10 +2636,10 @@ paths:
           in: header
           required: false
           schema:
-            description: ID of team to run requests as (optional parameter).
+            description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
             title: X-Friendli-Team
             type: string
-          description: ID of team to run requests as (optional parameter).
+          description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
       requestBody:
         required: true
         content:
@@ -2799,7 +2694,7 @@ paths:
           Update a Dedicated Endpoint deployment with new configuration.
 
           To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API Key.
+          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
 
           <Info>
           This API is currently in **Beta**.
@@ -2832,10 +2727,10 @@ paths:
           in: header
           required: false
           schema:
-            description: ID of team to run requests as (optional parameter).
+            description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
             title: X-Friendli-Team
             type: string
-          description: ID of team to run requests as (optional parameter).
+          description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
       responses:
         '200':
           description: Successful Response
@@ -2865,7 +2760,7 @@ paths:
           Delete an endpoint.
 
           To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API Key.
+          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
 
           <Info>
           This API is currently in **Beta**.
@@ -2919,10 +2814,10 @@ paths:
           in: header
           required: false
           schema:
-            description: ID of team to run requests as (optional parameter).
+            description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
             title: X-Friendli-Team
             type: string
-          description: ID of team to run requests as (optional parameter).
+          description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
       responses:
         '200':
           description: Successfully retrieved the endpoint version history.
@@ -2971,7 +2866,7 @@ paths:
           Given an endpoint ID, return its version history.
 
           To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API Key.
+          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
 
           <Info>
           This API is currently in **Beta**.
@@ -3005,10 +2900,10 @@ paths:
           in: header
           required: false
           schema:
-            description: ID of team to run requests as (optional parameter).
+            description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
             title: X-Friendli-Team
             type: string
-          description: ID of team to run requests as (optional parameter).
+          description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
       responses:
         '200':
           description: Successfully retrieved the endpoint status.
@@ -3042,7 +2937,7 @@ paths:
           Given an endpoint ID, return its current status.
 
           To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API Key.
+          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
 
           <Info>
           This API is currently in **Beta**.
@@ -3076,10 +2971,10 @@ paths:
           in: header
           required: false
           schema:
-            description: ID of team to run requests as (optional parameter).
+            description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
             title: X-Friendli-Team
             type: string
-          description: ID of team to run requests as (optional parameter).
+          description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
       responses:
         '200':
           description: Successfully requested to put the endpoint to sleep.
@@ -3112,7 +3007,7 @@ paths:
           Put a Dedicated Endpoint to sleep mode.
 
           To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API Key.
+          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
 
           <Info>
           This API is currently in **Beta**.
@@ -3146,10 +3041,10 @@ paths:
           in: header
           required: false
           schema:
-            description: ID of team to run requests as (optional parameter).
+            description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
             title: X-Friendli-Team
             type: string
-          description: ID of team to run requests as (optional parameter).
+          description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
       responses:
         '200':
           description: Successfully requested to wake up the endpoint.
@@ -3185,7 +3080,7 @@ paths:
           Wake up a sleeping Dedicated Endpoint.
 
           To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API Key.
+          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
 
           <Info>
           This API is currently in **Beta**.
@@ -3219,10 +3114,10 @@ paths:
           in: header
           required: false
           schema:
-            description: ID of team to run requests as (optional parameter).
+            description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
             title: X-Friendli-Team
             type: string
-          description: ID of team to run requests as (optional parameter).
+          description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
       responses:
         '200':
           description: Successfully requested to terminate the endpoint.
@@ -3255,7 +3150,7 @@ paths:
           Terminate an endpoint.
 
           To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API Key.
+          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
 
           <Info>
           This API is currently in **Beta**.
@@ -3289,10 +3184,10 @@ paths:
           in: header
           required: false
           schema:
-            description: ID of team to run requests as (optional parameter).
+            description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
             title: X-Friendli-Team
             type: string
-          description: ID of team to run requests as (optional parameter).
+          description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
       responses:
         '200':
           description: Successfully requested to restart the endpoint.
@@ -3328,7 +3223,7 @@ paths:
           Restart a failed or terminated Dedicated Endpoint.
 
           To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API Key.
+          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
 
           <Info>
           This API is currently in **Beta**.
@@ -3408,10 +3303,10 @@ paths:
           in: header
           required: false
           schema:
-            description: ID of team to run requests as (optional parameter).
+            description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
             title: X-Friendli-Team
             type: string
-          description: ID of team to run requests as (optional parameter).
+          description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
       responses:
         '200':
           description: Team cost response
@@ -3452,7 +3347,7 @@ paths:
           There may be a slight delay between usage and when it shows up in cost. If you need to call this endpoint repeatedly, wait at least 5 minutes between calls.
 
           To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API Key.
+          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
   /v1/team/usage:
     get:
       tags:
@@ -3589,10 +3484,10 @@ paths:
           in: header
           required: false
           schema:
-            description: ID of team to run requests as (optional parameter).
+            description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
             title: X-Friendli-Team
             type: string
-          description: ID of team to run requests as (optional parameter).
+          description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
       responses:
         '200':
           description: Team usage response
@@ -3607,7 +3502,7 @@ paths:
                     end_time: '2026-07-22T00:00:00Z'
                     results:
                       - product_type: model_apis
-                        model: zai-org/GLM-5.3
+                        model: zai-org/GLM-5.4
                         user_id: user_id_123
                         num_model_requests: 9820
                         input_tokens: 291279167
@@ -3650,7 +3545,7 @@ paths:
           If `X-Friendli-Team` is omitted, this endpoint uses the default team configured in Friendli Suite.
 
           To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API Key.
+          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
   /beta/dataset:
     post:
       tags:
@@ -3665,10 +3560,10 @@ paths:
           in: header
           required: false
           schema:
-            description: ID of team to run requests as (optional parameter).
+            description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
             title: X-Friendli-Team
             type: string
-          description: ID of team to run requests as (optional parameter).
+          description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
       requestBody:
         required: true
         content:
@@ -3709,7 +3604,7 @@ paths:
           Create a new dataset.
 
           To request successfully, it is required to enter a **Personal API Key** (e.g. flp_XXX) in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn more and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API Key.
+          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn more and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
 
           <Info>
           This API is currently in **Beta**.
@@ -3771,10 +3666,10 @@ paths:
           in: header
           required: false
           schema:
-            description: ID of team to run requests as (optional parameter).
+            description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
             title: X-Friendli-Team
             type: string
-          description: ID of team to run requests as (optional parameter).
+          description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
       responses:
         '200':
           description: OK
@@ -3810,7 +3705,7 @@ paths:
           List datasets.
 
           To request successfully, it is required to enter a **Personal API Key** (e.g. flp_XXX) in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn more and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API Key.
+          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn more and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
 
           <Info>
           This API is currently in **Beta**.
@@ -3844,10 +3739,10 @@ paths:
           in: header
           required: false
           schema:
-            description: ID of team to run requests as (optional parameter).
+            description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
             title: X-Friendli-Team
             type: string
-          description: ID of team to run requests as (optional parameter).
+          description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
       responses:
         '200':
           description: OK
@@ -3882,7 +3777,7 @@ paths:
           Get dataset info.
 
           To request successfully, it is required to enter a **Personal API Key** (e.g. flp_XXX) in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn more and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API Key.
+          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn more and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
 
           <Info>
           This API is currently in **Beta**.
@@ -3915,10 +3810,10 @@ paths:
           in: header
           required: false
           schema:
-            description: ID of team to run requests as (optional parameter).
+            description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
             title: X-Friendli-Team
             type: string
-          description: ID of team to run requests as (optional parameter).
+          description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
       responses:
         '200':
           description: Successful Response
@@ -3945,7 +3840,7 @@ paths:
           Delete a dataset.
 
           To request successfully, it is required to enter a **Personal API Key** (e.g. flp_XXX) in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn more and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API Key.
+          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn more and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
 
           <Info>
           This API is currently in **Beta**.
@@ -3985,10 +3880,10 @@ paths:
           in: header
           required: false
           schema:
-            description: ID of team to run requests as (optional parameter).
+            description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
             title: X-Friendli-Team
             type: string
-          description: ID of team to run requests as (optional parameter).
+          description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
       responses:
         '200':
           description: OK
@@ -4016,7 +3911,7 @@ paths:
           Create a new version.
 
           To request successfully, it is required to enter a **Personal API Key** (e.g. flp_XXX) in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn more and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API Key.
+          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn more and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
 
           <Info>
           This API is currently in **Beta**.
@@ -4049,10 +3944,10 @@ paths:
           in: header
           required: false
           schema:
-            description: ID of team to run requests as (optional parameter).
+            description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
             title: X-Friendli-Team
             type: string
-          description: ID of team to run requests as (optional parameter).
+          description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
       responses:
         '200':
           description: OK
@@ -4080,7 +3975,7 @@ paths:
           List versions.
 
           To request successfully, it is required to enter a **Personal API Key** (e.g. flp_XXX) in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn more and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API Key.
+          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn more and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
 
           <Info>
           This API is currently in **Beta**.
@@ -4122,10 +4017,10 @@ paths:
           in: header
           required: false
           schema:
-            description: ID of team to run requests as (optional parameter).
+            description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
             title: X-Friendli-Team
             type: string
-          description: ID of team to run requests as (optional parameter).
+          description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
       responses:
         '200':
           description: OK
@@ -4153,7 +4048,7 @@ paths:
           Get version info.
 
           To request successfully, it is required to enter a **Personal API Key** (e.g. flp_XXX) in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn more and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API Key.
+          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn more and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
 
           <Info>
           This API is currently in **Beta**.
@@ -4194,10 +4089,10 @@ paths:
           in: header
           required: false
           schema:
-            description: ID of team to run requests as (optional parameter).
+            description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
             title: X-Friendli-Team
             type: string
-          description: ID of team to run requests as (optional parameter).
+          description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
       responses:
         '200':
           description: Successful Response
@@ -4224,7 +4119,7 @@ paths:
           Delete a version.
 
           To request successfully, it is required to enter a **Personal API Key** (e.g. flp_XXX) in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn more and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API Key.
+          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn more and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
 
           <Info>
           This API is currently in **Beta**.
@@ -4264,10 +4159,10 @@ paths:
           in: header
           required: false
           schema:
-            description: ID of team to run requests as (optional parameter).
+            description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
             title: X-Friendli-Team
             type: string
-          description: ID of team to run requests as (optional parameter).
+          description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
       responses:
         '200':
           description: OK
@@ -4295,7 +4190,7 @@ paths:
           Create a new split.
 
           To request successfully, it is required to enter a **Personal API Key** (e.g. flp_XXX) in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn more and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API Key.
+          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn more and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
 
           <Info>
           This API is currently in **Beta**.
@@ -4359,10 +4254,10 @@ paths:
           in: header
           required: false
           schema:
-            description: ID of team to run requests as (optional parameter).
+            description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
             title: X-Friendli-Team
             type: string
-          description: ID of team to run requests as (optional parameter).
+          description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
       responses:
         '200':
           description: OK
@@ -4390,7 +4285,7 @@ paths:
           List splits.
 
           To request successfully, it is required to enter a **Personal API Key** (e.g. flp_XXX) in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn more and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API Key.
+          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn more and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
 
           <Info>
           This API is currently in **Beta**.
@@ -4432,10 +4327,10 @@ paths:
           in: header
           required: false
           schema:
-            description: ID of team to run requests as (optional parameter).
+            description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
             title: X-Friendli-Team
             type: string
-          description: ID of team to run requests as (optional parameter).
+          description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
       responses:
         '200':
           description: OK
@@ -4463,7 +4358,7 @@ paths:
           Get split info.
 
           To request successfully, it is required to enter a **Personal API Key** (e.g. flp_XXX) in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn more and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API Key.
+          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn more and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
 
           <Info>
           This API is currently in **Beta**.
@@ -4504,10 +4399,10 @@ paths:
           in: header
           required: false
           schema:
-            description: ID of team to run requests as (optional parameter).
+            description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
             title: X-Friendli-Team
             type: string
-          description: ID of team to run requests as (optional parameter).
+          description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
       responses:
         '200':
           description: Successful Response
@@ -4536,7 +4431,7 @@ paths:
           Delete a split.
 
           To request successfully, it is required to enter a **Personal API Key** (e.g. flp_XXX) in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn more and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API Key.
+          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn more and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
 
           <Info>
           This API is currently in **Beta**.
@@ -4578,10 +4473,10 @@ paths:
           in: header
           required: false
           schema:
-            description: ID of team to run requests as (optional parameter).
+            description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
             title: X-Friendli-Team
             type: string
-          description: ID of team to run requests as (optional parameter).
+          description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
       requestBody:
         required: true
         content:
@@ -4618,7 +4513,7 @@ paths:
           Add samples to dataset.
 
           To request successfully, it is required to enter a **Personal API Key** (e.g. flp_XXX) in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn more and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API Key.
+          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn more and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
 
           <Info>
           This API is currently in **Beta**.
@@ -4690,10 +4585,10 @@ paths:
           in: header
           required: false
           schema:
-            description: ID of team to run requests as (optional parameter).
+            description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
             title: X-Friendli-Team
             type: string
-          description: ID of team to run requests as (optional parameter).
+          description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
       responses:
         '200':
           description: OK
@@ -4723,7 +4618,7 @@ paths:
           List samples.
 
           To request successfully, it is required to enter a **Personal API Key** (e.g. flp_XXX) in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn more and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API Key.
+          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn more and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
 
           <Info>
           This API is currently in **Beta**.
@@ -4764,10 +4659,10 @@ paths:
           in: header
           required: false
           schema:
-            description: ID of team to run requests as (optional parameter).
+            description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
             title: X-Friendli-Team
             type: string
-          description: ID of team to run requests as (optional parameter).
+          description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
       requestBody:
         required: true
         content:
@@ -4801,7 +4696,7 @@ paths:
           Update samples.
 
           To request successfully, it is required to enter a **Personal API Key** (e.g. flp_XXX) in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn more and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API Key.
+          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn more and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
 
           <Info>
           This API is currently in **Beta**.
@@ -4843,10 +4738,10 @@ paths:
           in: header
           required: false
           schema:
-            description: ID of team to run requests as (optional parameter).
+            description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
             title: X-Friendli-Team
             type: string
-          description: ID of team to run requests as (optional parameter).
+          description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
       requestBody:
         required: true
         content:
@@ -4885,7 +4780,7 @@ paths:
           Delete samples.
 
           To request successfully, it is required to enter a **Personal API Key** (e.g. flp_XXX) in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn more and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API Key.
+          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn more and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
 
           <Info>
           This API is currently in **Beta**.
@@ -4911,10 +4806,10 @@ paths:
           in: header
           required: false
           schema:
-            description: ID of team to run requests as (optional parameter).
+            description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
             title: X-Friendli-Team
             type: string
-          description: ID of team to run requests as (optional parameter).
+          description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
       requestBody:
         required: true
         content:
@@ -4950,7 +4845,7 @@ paths:
           Initiate file upload.
 
           To request successfully, it is required to enter a **Personal API Key** (e.g. flp_XXX) in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn more and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API Key.
+          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn more and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
 
           <Info>
           This API is currently in **Beta**.
@@ -4984,10 +4879,10 @@ paths:
           in: header
           required: false
           schema:
-            description: ID of team to run requests as (optional parameter).
+            description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
             title: X-Friendli-Team
             type: string
-          description: ID of team to run requests as (optional parameter).
+          description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
       responses:
         '200':
           description: Successful Response
@@ -5014,7 +4909,7 @@ paths:
           Complete file upload.
 
           To request successfully, it is required to enter a **Personal API Key** (e.g. flp_XXX) in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn more and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API Key.
+          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn more and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
 
           <Info>
           This API is currently in **Beta**.
@@ -5047,10 +4942,10 @@ paths:
           in: header
           required: false
           schema:
-            description: ID of team to run requests as (optional parameter).
+            description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
             title: X-Friendli-Team
             type: string
-          description: ID of team to run requests as (optional parameter).
+          description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
       responses:
         '200':
           description: OK
@@ -5090,7 +4985,7 @@ paths:
           Get file info.
 
           To request successfully, it is required to enter a **Personal API Key** (e.g. flp_XXX) in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn more and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API Key.
+          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn more and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
 
           <Info>
           This API is currently in **Beta**.
@@ -5124,10 +5019,10 @@ paths:
           in: header
           required: false
           schema:
-            description: ID of team to run requests as (optional parameter).
+            description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
             title: X-Friendli-Team
             type: string
-          description: ID of team to run requests as (optional parameter).
+          description: ID of team to run requests as (optional parameter). Not accepted with a Project API Key, which always runs as the team of its project.
       responses:
         '200':
           description: OK
@@ -5161,7 +5056,7 @@ paths:
           Get file download URL.
 
           To request successfully, it is required to enter a **Personal API Key** (e.g. flp_XXX) in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn more and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API Key.
+          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn more and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
 
           <Info>
           This API is currently in **Beta**.
@@ -6775,7 +6670,7 @@ components:
           title: Model
           description: Code of the model to use. See [available model list](https://friendli.ai/docs/guides/model-apis/pricing#billing-methods).
           examples:
-            - zai-org/GLM-5.3
+            - zai-org/GLM-5.4
         bad_word_tokens:
           anyOf:
             - items:
@@ -7011,7 +6906,7 @@ components:
           title: Model
           description: Code of the model to use. See [available model list](https://friendli.ai/docs/guides/model-apis/pricing#billing-methods).
           examples:
-            - zai-org/GLM-5.3
+            - zai-org/GLM-5.4
         bad_word_tokens:
           anyOf:
             - items:
@@ -7869,7 +7764,7 @@ components:
         messages:
           - content: Hello, summarize what you can do in one sentence.
             role: user
-        model: zai-org/GLM-5.3
+        model: zai-org/GLM-5.4
     ContainerMessagesSuccess:
       properties:
         id:
@@ -9990,24 +9885,6 @@ components:
         - replicas
       title: EndpointSimplescaleConfig
       description: Simple scaling options.
-    FileBuiltInTool:
-      properties:
-        type:
-          type: string
-          const: file:text
-          title: Type
-          description: The type of the file parser tool. Only .txt and .pdf files are supported.
-        files:
-          items:
-            type: string
-          type: array
-          title: Files
-          description: A List of file IDs. For now, only one file is supported.
-      type: object
-      required:
-        - type
-        - files
-      title: FileBuiltInTool
     FileGetDownloadUrlResponse:
       properties:
         fileId:
@@ -10134,23 +10011,6 @@ components:
         - fileId
       title: FileInitUploadResponse
       description: Initiate file upload response.
-    FriendliBuiltInTool:
-      properties:
-        type:
-          type: string
-          enum:
-            - math:calculator
-            - math:statistics
-            - math:calendar
-            - web:search
-            - web:url
-            - code:python-interpreter
-          title: Type
-          description: The type of the built-in tool provided by Friendli.
-      type: object
-      required:
-        - type
-      title: FriendliBuiltInTool
     Function:
       properties:
         description:
@@ -10331,17 +10191,6 @@ components:
         - READY
       title: InferenceDeploymentStatus
       description: Status of inference deployment.
-    IntegratedBuiltInTool:
-      properties:
-        type:
-          type: string
-          const: linkup:search
-          title: Type
-          description: The type of the integrated third-party tool.
-      type: object
-      required:
-        - type
-      title: IntegratedBuiltInTool
     InterleavedField:
       type: string
       enum:
@@ -13717,7 +13566,7 @@ components:
           title: Model
           description: Code of the model to use. See [available model list](https://friendli.ai/docs/guides/model-apis/pricing#billing-methods).
           examples:
-            - zai-org/GLM-5.3
+            - zai-org/GLM-5.4
         messages:
           items:
             $ref: '#/components/schemas/Message'
@@ -13963,7 +13812,7 @@ components:
             role: system
           - content: Hello!
             role: user
-        model: zai-org/GLM-5.3
+        model: zai-org/GLM-5.4
     ServerlessChatRenderBody:
       properties:
         model:
@@ -13971,7 +13820,7 @@ components:
           title: Model
           description: Code of the model to use. See [available model list](https://friendli.ai/docs/guides/model-apis/pricing#billing-methods).
           examples:
-            - zai-org/GLM-5.3
+            - zai-org/GLM-5.4
         messages:
           items:
             $ref: '#/components/schemas/Message'
@@ -14013,7 +13862,7 @@ components:
             role: system
           - content: Hello!
             role: user
-        model: zai-org/GLM-5.3
+        model: zai-org/GLM-5.4
     ServerlessChatRenderSuccess:
       properties:
         text:
@@ -14039,7 +13888,7 @@ components:
           title: Model
           description: Code of the model to use. See [available model list](https://friendli.ai/docs/guides/model-apis/pricing#billing-methods).
           examples:
-            - zai-org/GLM-5.3
+            - zai-org/GLM-5.4
         tokens:
           items:
             type: integer
@@ -14060,7 +13909,7 @@ components:
         - tokens
       title: ServerlessDetokenizationBody
       example:
-        model: zai-org/GLM-5.3
+        model: zai-org/GLM-5.4
         tokens:
           - 128000
           - 3923
@@ -14145,7 +13994,7 @@ components:
           title: Model
           description: Code of the model to use. See [available model list](https://friendli.ai/docs/guides/model-apis/pricing#billing-methods).
           examples:
-            - zai-org/GLM-5.3
+            - zai-org/GLM-5.4
         system:
           anyOf:
             - anyOf:
@@ -14264,7 +14113,7 @@ components:
         messages:
           - content: Hello, summarize what you can do in one sentence.
             role: user
-        model: zai-org/GLM-5.3
+        model: zai-org/GLM-5.4
     ServerlessMessagesSuccess:
       properties:
         id:
@@ -14416,7 +14265,7 @@ components:
           title: Model
           description: Code of the model to use. See [available model list](https://friendli.ai/docs/guides/model-apis/pricing#billing-methods).
           examples:
-            - zai-org/GLM-5.3
+            - zai-org/GLM-5.4
       additionalProperties: true
       type: object
       required:
@@ -14425,7 +14274,7 @@ components:
       title: ServerlessResponsesBody
       example:
         input: Hello!
-        model: zai-org/GLM-5.3
+        model: zai-org/GLM-5.4
     ServerlessResponsesSuccess:
       properties:
         id:
@@ -14496,7 +14345,7 @@ components:
           title: Model
           description: Code of the model to use. See [available model list](https://friendli.ai/docs/guides/model-apis/pricing#billing-methods).
           examples:
-            - zai-org/GLM-5.3
+            - zai-org/GLM-5.4
         prompt:
           type: string
           title: Prompt
@@ -14509,7 +14358,7 @@ components:
         - prompt
       title: ServerlessTokenizationBody
       example:
-        model: zai-org/GLM-5.3
+        model: zai-org/GLM-5.4
         prompt: What is generative AI?
     ServerlessTokenizationSuccess:
       properties:
@@ -14523,249 +14372,6 @@ components:
       required:
         - tokens
       title: ServerlessTokenizationSuccess
-    ServerlessToolAssistedChatCompleteSuccess:
-      $ref: '#/components/schemas/ChatResult'
-      title: ServerlessToolAssistedChatCompleteSuccess
-    ServerlessToolAssistedChatCompletionBody:
-      properties:
-        model:
-          type: string
-          title: Model
-          description: Code of the model to use. See [available model list](https://friendli.ai/docs/guides/model-apis/pricing#billing-methods).
-          examples:
-            - zai-org/GLM-5.3
-        messages:
-          items:
-            $ref: '#/components/schemas/Message'
-          type: array
-          title: Messages
-          description: A list of messages comprising the conversation so far.
-          examples:
-            - - content: You are a helpful assistant.
-                role: system
-              - content: Hello!
-                role: user
-        chat_template_kwargs:
-          anyOf:
-            - additionalProperties: true
-              type: object
-            - type: 'null'
-          title: Chat Template Kwargs
-          description: Additional keyword arguments supplied to the template renderer. These parameters will be available for use within the chat template.
-        eos_token:
-          anyOf:
-            - items:
-                type: integer
-              type: array
-            - type: 'null'
-          title: Eos Token
-          description: A list of endpoint sentence tokens.
-        frequency_penalty:
-          anyOf:
-            - type: number
-            - type: 'null'
-          title: Frequency Penalty
-          description: Number between -2.0 and 2.0. Positive values penalizes tokens that have been sampled, taking into account their frequency in the preceding text. This penalization diminishes the model's tendency to reproduce identical lines verbatim.
-        logit_bias:
-          anyOf:
-            - additionalProperties: true
-              type: object
-            - type: 'null'
-          title: Logit Bias
-          description: Accepts a JSON object that maps tokens to an associated bias value. Mathematically, the bias is added to the logits generated by the model prior to sampling. The exact effect will vary per model.
-        logprobs:
-          anyOf:
-            - type: boolean
-            - type: 'null'
-          title: Logprobs
-          description: Whether to return log probabilities of the output tokens or not.
-        max_tokens:
-          anyOf:
-            - type: integer
-            - type: 'null'
-          title: Max Tokens
-          description: The maximum number of tokens to generate. For decoder-only models like GPT, the length of your input tokens plus `max_tokens` should not exceed the model's maximum length (e.g., 2048 for OpenAI GPT-3). For encoder-decoder models like T5 or BlenderBot, `max_tokens` should not exceed the model's maximum output length. This is similar to Hugging Face's [`max_new_tokens`](https://huggingface.co/docs/transformers/v4.26.0/en/main_classes/text_generation#transformers.GenerationConfig.max_new_tokens) argument.
-        min_p:
-          anyOf:
-            - type: number
-            - type: 'null'
-          title: Min P
-          description: A scaling factor used to determine the minimum token probability threshold. This threshold is calculated as `min_p` multiplied by the probability of the most likely token. Tokens with probabilities below this scaled threshold are excluded from sampling. Values range from 0.0 (inclusive) to 1.0 (inclusive). Higher values result in stricter filtering, while lower values allow for greater diversity. The default value of 0.0 disables filtering, allowing all tokens to be considered for sampling.
-        n:
-          anyOf:
-            - type: integer
-            - type: 'null'
-          title: N
-          description: The number of independently generated results for the prompt. Defaults to 1. This is similar to Hugging Face's [`num_return_sequences`](https://huggingface.co/docs/transformers/v4.26.0/en/main_classes/text_generation#transformers.GenerationConfig.num_return_sequences) argument.
-        parallel_tool_calls:
-          anyOf:
-            - type: boolean
-            - type: 'null'
-          title: Parallel Tool Calls
-          description: Whether to enable parallel function calling.
-        presence_penalty:
-          anyOf:
-            - type: number
-            - type: 'null'
-          title: Presence Penalty
-          description: Number between -2.0 and 2.0. Positive values penalizes tokens that have been sampled at least once in the existing text.
-        repetition_penalty:
-          anyOf:
-            - type: number
-              exclusiveMinimum: 0.0
-            - type: 'null'
-          title: Repetition Penalty
-          description: Penalizes tokens that have already appeared in the generated result (plus the input tokens for decoder-only models). Should be a positive value (1.0 means no penalty and is the default). See [Keskar et al., 2019](https://arxiv.org/abs/1909.05858) for more details. This is similar to Hugging Face's [`repetition_penalty`](https://huggingface.co/docs/transformers/v4.26.0/en/main_classes/text_generation#transformers.generationconfig.repetition_penalty) argument.
-        reasoning_effort:
-          anyOf:
-            - type: string
-              enum:
-                - minimal
-                - low
-                - medium
-                - high
-                - xhigh
-                - max
-                - ultracode
-            - type: 'null'
-          title: Reasoning Effort
-          description: Sets how much reasoning the model does before answering. Higher values give more thorough responses but take longer. This affects reasoning models only, and the available options depend on the model.
-        reasoning_budget:
-          anyOf:
-            - type: integer
-            - type: 'null'
-          title: Reasoning Budget
-          description: Specifies a positive integer that defines a limit on the number of tokens used for internal reasoning tokens. This parameter is only effective for reasoning models.
-        seed:
-          anyOf:
-            - items:
-                type: integer
-              type: array
-            - type: integer
-            - type: 'null'
-          title: Seed
-          description: Seed to control random procedure. If nothing is given, random seed is used for sampling, and return the seed along with the generated result. When using the `n` argument, you can pass a list of seed values to control all of the independent generations.
-        stop:
-          anyOf:
-            - items:
-                type: string
-              type: array
-            - type: 'null'
-          title: Stop
-          description: When one of the stop phrases appears in the generation result, the API will stop generation. The stop phrases are excluded from the result. Defaults to empty list.
-        stream:
-          type: boolean
-          title: Stream
-          description: Whether to stream the generation result. When set to `true`, each token is sent as [server-sent events](https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events/Using_server-sent_events#event_stream_format) once generated.
-          default: false
-        stream_options:
-          anyOf:
-            - $ref: '#/components/schemas/StreamOptions'
-            - type: 'null'
-          description: |-
-            Options related to stream.
-            It can only be used when `stream: true`.
-        parse_reasoning:
-          anyOf:
-            - type: boolean
-            - type: 'null'
-          title: Parse Reasoning
-          description: |-
-            Parses model reasoning into `reasoning_content` while keeping the answer in `content`. Default value may vary between endpoints.
-
-            For more detailed information, please refer [here](https://friendli.ai/docs/guides/reasoning#reasoning-parsing-with-friendli).
-        include_reasoning:
-          anyOf:
-            - type: boolean
-            - type: 'null'
-          title: Include Reasoning
-          description: |-
-            When `parse_reasoning=true`, include parsed reasoning (`reasoning_content`). Defaults to true.
-
-            For more detailed information, please refer [here](https://friendli.ai/docs/guides/reasoning#reasoning-parsing-with-friendli).
-        temperature:
-          anyOf:
-            - type: number
-            - type: 'null'
-          title: Temperature
-          description: Sampling temperature. Smaller temperature makes the generation result closer to greedy, argmax (i.e., `top_k = 1`) sampling. Defaults to 1.0. This is similar to Hugging Face's [`temperature`](https://huggingface.co/docs/transformers/v4.26.0/en/main_classes/text_generation#transformers.generationconfig.temperature) argument.
-        tool_choice:
-          anyOf:
-            - $ref: '#/components/schemas/ChatCompleteBodyToolChoice'
-            - type: string
-          title: Tool Choice
-          description: |
-            Determines the tool calling behavior of the model.
-            When set to `none`, the model will bypass tool execution and generate a response directly.
-            In `auto` mode (the default), the model dynamically decides whether to call a tool or respond with a message.
-            Alternatively, setting `required` ensures that the model invokes at least one tool before responding to the user.
-            You can also specify a particular tool by `{"type": "function", "function": {"name": "my_function"}}`.
-        top_k:
-          anyOf:
-            - type: integer
-            - type: 'null'
-          title: Top K
-          description: Limits sampling to the top k tokens with the highest probabilities. Values range from 0 (no filtering) to the model's vocabulary size (inclusive). The default value of 0 applies no filtering, allowing all tokens.
-        top_logprobs:
-          anyOf:
-            - type: integer
-            - type: 'null'
-          title: Top Logprobs
-          description: The number of most likely tokens to return at each token position, each with an associated log probability. `logprobs` must be set to true if this parameter is used.
-        top_p:
-          anyOf:
-            - type: number
-            - type: 'null'
-          title: Top P
-          description: Keeps only the smallest set of tokens whose cumulative probabilities reach `top_p` or higher. Values range from 0.0 to 1.0 (inclusive). The default value of 1.0 includes all tokens, allowing maximum diversity.
-        xtc_threshold:
-          anyOf:
-            - type: number
-            - type: 'null'
-          title: Xtc Threshold
-          description: A probability threshold used to identify “top choice” tokens for exclusion in XTC (Exclude Top Choices) sampling. Tokens with probabilities at or above this threshold are considered viable candidates, and all but the least likely viable token are excluded from sampling. This option reduces the dominance of highly probable tokens while preserving some diversity by keeping the least confident “top choice.” Values range from 0.0 (inclusive) to 1.0 (inclusive). Higher values make the filtering more selective by requiring higher probabilities to trigger exclusion, while lower values apply filtering more broadly. The default value of 0.0 disables XTC filtering entirely.
-        xtc_probability:
-          anyOf:
-            - type: number
-            - type: 'null'
-          title: Xtc Probability
-          description: The probability that XTC (Exclude Top Choices) filtering will be applied for each sampling decision. When XTC is triggered, high-probability tokens above the `xtc_threshold` are excluded except for the least likely viable token. This stochastic activation allows for a balance between standard sampling and creativity-boosting exclusion filtering. Values range from 0.0 (inclusive) to 1.0 (inclusive), where 0.0 means XTC is never applied, 1.0 means XTC is always applied when viable tokens exist, and intermediate values provide probabilistic activation. The default value of 0.0 disables XTC filtering.
-        tools:
-          anyOf:
-            - items:
-                $ref: '#/components/schemas/ToolAssistedChatTool'
-              type: array
-            - type: 'null'
-          title: Tools
-          description: |-
-            A list of tools the model may call.
-            A maximum of 128 functions is supported.
-            Use this to provide a list of functions the model may generate JSON inputs for.
-            For more detailed information about each tool, please refer [here](https://friendli.ai/docs/guides/model-apis/tool-assisted-api#built-in-tools).
-        resume_generation:
-          type: boolean
-          title: Resume Generation
-          description: |-
-            Enable to continue text generation even after an error occurs during a tool call.
-
-            Note that enabling this option may use more tokens, as the system generates additional content to handle errors gracefully.
-            However, if the system fails more than 8 times, the generation will stop regardless.
-
-            ***Tip***
-            This is useful in scenarios where you want to maintain text generation flow despite errors, such as when generating long-form content.
-            The user will not be interrupted by tool call issues, ensuring a smoother experience.
-      type: object
-      required:
-        - model
-        - messages
-      title: ServerlessToolAssistedChatCompletionBody
-      example:
-        messages:
-          - content: What is 3 + 6?
-            role: user
-        model: zai-org/GLM-5.3
-        tools:
-          - type: math:calculator
     SplitInfo:
       properties:
         id:
@@ -15045,35 +14651,6 @@ components:
       required:
         - arguments
       title: StreamedFunctionResult
-    StreamedToolAssistedChatEvent:
-      oneOf:
-        - $ref: '#/components/schemas/StreamedToolAssistedChatToken'
-          title: Token
-        - $ref: '#/components/schemas/StreamedToolAssistedChatToolStatus'
-          title: Tool Status
-    StreamedToolAssistedChatToken:
-      properties:
-        data:
-          $ref: '#/components/schemas/StreamedChatData'
-      type: object
-      required:
-        - data
-      title: StreamedToolAssistedChatToken
-      description: Token chunk, sent as an unnamed SSE event (`data:` only).
-    StreamedToolAssistedChatToolStatus:
-      properties:
-        event:
-          type: string
-          const: tool_status
-          title: Event
-          description: The type of the event.
-        data:
-          $ref: '#/components/schemas/ToolStatusData'
-      type: object
-      required:
-        - event
-        - data
-      title: StreamedToolAssistedChatToolStatus
     StreamedToolCallResult:
       properties:
         type:
@@ -15233,28 +14810,6 @@ components:
         - type
         - function
       title: Tool
-    ToolAssistedChatTool:
-      oneOf:
-        - $ref: '#/components/schemas/Tool'
-          title: Function
-        - $ref: '#/components/schemas/FriendliBuiltInTool'
-          title: Friendli
-        - $ref: '#/components/schemas/IntegratedBuiltInTool'
-          title: Integrated
-        - $ref: '#/components/schemas/FileBuiltInTool'
-          title: File
-      discriminator:
-        propertyName: type
-        mapping:
-          code:python-interpreter: '#/components/schemas/FriendliBuiltInTool'
-          file:text: '#/components/schemas/FileBuiltInTool'
-          function: '#/components/schemas/Tool'
-          linkup:search: '#/components/schemas/IntegratedBuiltInTool'
-          math:calculator: '#/components/schemas/FriendliBuiltInTool'
-          math:calendar: '#/components/schemas/FriendliBuiltInTool'
-          math:statistics: '#/components/schemas/FriendliBuiltInTool'
-          web:search: '#/components/schemas/FriendliBuiltInTool'
-          web:url: '#/components/schemas/FriendliBuiltInTool'
     ToolCallResult:
       properties:
         type:
@@ -15301,119 +14856,6 @@ components:
         - content
         - tool_call_id
       title: ToolMessage
-    ToolStatusData:
-      properties:
-        tool_call_id:
-          type: string
-          title: Tool Call Id
-          description: The ID of the tool call.
-        name:
-          type: string
-          enum:
-            - linkup:search
-            - math:calculator
-            - math:statistics
-            - math:calendar
-            - web:search
-            - web:url
-            - code:python-interpreter
-            - file:text
-          title: Name
-          description: The name of the built-in tool.
-        status:
-          type: string
-          enum:
-            - STARTED
-            - UPDATING
-            - ENDED
-            - ERRORED
-          title: Status
-          description: Indicates the current execution status of the tool.
-        parameters:
-          items:
-            $ref: '#/components/schemas/ToolStatusParameter'
-          type: array
-          title: Parameters
-        result:
-          anyOf:
-            - type: string
-            - type: 'null'
-          title: Result
-          description: The output from the tool's execution.
-        files:
-          anyOf:
-            - items:
-                $ref: '#/components/schemas/ToolStatusFile'
-              type: array
-            - type: 'null'
-          title: Files
-        message:
-          anyOf:
-            - type: string
-            - type: 'null'
-          title: Message
-          description: Message generated by the tool's execution.
-        error:
-          anyOf:
-            - $ref: '#/components/schemas/ToolStatusError'
-            - type: 'null'
-        timestamp:
-          type: number
-          title: Timestamp
-          description: The Unix timestamp (in seconds) for when the event occurred.
-      type: object
-      required:
-        - tool_call_id
-        - name
-        - status
-        - parameters
-        - timestamp
-      title: ToolStatusData
-    ToolStatusError:
-      properties:
-        type:
-          type: string
-          title: Type
-          description: The type of error encountered during the tool's execution.
-        msg:
-          type: string
-          title: Msg
-          description: The message of error.
-      type: object
-      required:
-        - type
-        - msg
-      title: ToolStatusError
-    ToolStatusFile:
-      properties:
-        name:
-          type: string
-          title: Name
-          description: The name of the file generated by the tool's execution.
-        url:
-          type: string
-          title: Url
-          description: URL of the file generated by the tool's execution.
-      type: object
-      required:
-        - name
-        - url
-      title: ToolStatusFile
-    ToolStatusParameter:
-      properties:
-        name:
-          type: string
-          title: Name
-          description: The name of the tool's function parameter.
-        value:
-          type: string
-          title: Value
-          description: The value of the tool's function parameter.
-      type: object
-      required:
-        - name
-        - value
-      title: ToolStatusParameter
     UrlImageItem:
       properties:
         seed:
@@ -15525,7 +14967,7 @@ components:
           title: Model
           description: When `group_by=model`, this field provides the model ID of the grouped usage result. For Model APIs usage, this is the model ID. For Dedicated Endpoints usage, this is the endpoint ID.
           examples:
-            - zai-org/GLM-5.3
+            - zai-org/GLM-5.4
         user_id:
           anyOf:
             - type: string
@@ -15668,6 +15110,11 @@ components:
         type:
           type: string
           title: Error Type
+        input:
+          title: Input
+        ctx:
+          type: object
+          title: Context
       type: object
       required:
         - loc
@@ -15731,7 +15178,6 @@ components:
 
 tags:
   - name: Serverless.Chat
-  - name: Serverless.ToolAssistedChat
   - name: Serverless.Responses
   - name: Serverless.Messages
   - name: Serverless.ChatRender
