@@ -105,7 +105,7 @@ paths:
 
           See available models at [this pricing table](/guides/model-apis/pricing).
 
-          To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
+          To request successfully, it is mandatory to enter a **personal API key** (e.g. flp_XXX) value in the **Bearer Token** field.
           Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
 
           <Tip>You can explore examples on the [Friendli Model APIs](https://friendli.ai/get-started/model-apis) playground and adjust settings with just a few clicks.</Tip>
@@ -216,7 +216,7 @@ paths:
           The Responses API may not be supported by all models available on Model APIs.
           </Note>
 
-          To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
+          To request successfully, it is mandatory to enter a **personal API key** (e.g. flp_XXX) value in the **Bearer Token** field.
           Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
 
           <Info>
@@ -338,7 +338,7 @@ paths:
           The Messages API may not be supported by all models available on Model APIs.
           </Note>
 
-          To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
+          To request successfully, it is mandatory to enter a **personal API key** (e.g. flp_XXX) value in the **Bearer Token** field.
           Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
 
           <Warning>Server-side tools are not supported in the Messages API. In `tools`, only custom/client function tools are used; non-`custom` tool types are ignored.</Warning>
@@ -407,7 +407,7 @@ paths:
 
           See available models at [this pricing table](/guides/model-apis/pricing).
 
-          To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
+          To request successfully, it is mandatory to enter a **personal API key** (e.g. flp_XXX) value in the **Bearer Token** field.
           Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
   /serverless/v1/completions:
     post:
@@ -496,7 +496,7 @@ paths:
 
           See available models at [this pricing table](/guides/model-apis/pricing).
 
-          To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
+          To request successfully, it is mandatory to enter a **personal API key** (e.g. flp_XXX) value in the **Bearer Token** field.
           Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
 
           <Tip>You can explore examples on the [Friendli Model APIs](https://friendli.ai/get-started/model-apis) playground and adjust settings with just a few clicks.</Tip>
@@ -580,7 +580,7 @@ paths:
 
           See available models at [this pricing table](/guides/model-apis/pricing).
 
-          To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
+          To request successfully, it is mandatory to enter a **personal API key** (e.g. flp_XXX) value in the **Bearer Token** field.
           Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
 
           <Tip>You can explore examples on the [Friendli Model APIs](https://friendli.ai/get-started/model-apis) playground and adjust settings with just a few clicks.</Tip>
@@ -640,7 +640,7 @@ paths:
         content: |-
           Convert text input into token IDs.
 
-          To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
+          To request successfully, it is mandatory to enter a **personal API key** (e.g. flp_XXX) value in the **Bearer Token** field.
           Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
   /serverless/v1/detokenize:
     post:
@@ -691,7 +691,7 @@ paths:
         content: |-
           Convert a list of token IDs back into text.
 
-          To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
+          To request successfully, it is mandatory to enter a **personal API key** (e.g. flp_XXX) value in the **Bearer Token** field.
           Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
   /dedicated/v1/chat/completions:
     post:
@@ -774,7 +774,7 @@ paths:
         content: |-
           Generate a model response from a list of messages comprising a conversation. Compatible with the OpenAI Chat Completions API, with support for streaming, tool calls, and structured outputs.
 
-          To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
+          To request successfully, it is mandatory to enter a **personal API key** (e.g. flp_XXX) value in the **Bearer Token** field.
           Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
   /dedicated/v1/responses:
     post:
@@ -877,7 +877,7 @@ paths:
         content: |-
           Generate a model response from text or image inputs. Follows the OpenAI Responses API format, with support for streaming, function and custom tool calls, structured outputs, and reasoning controls.
 
-          To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
+          To request successfully, it is mandatory to enter a **personal API key** (e.g. flp_XXX) value in the **Bearer Token** field.
           Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
 
           <Info>
@@ -942,7 +942,7 @@ paths:
         content: |-
           Render a list of chat messages into the prompt text sent to the model.
 
-          To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
+          To request successfully, it is mandatory to enter a **personal API key** (e.g. flp_XXX) value in the **Bearer Token** field.
           Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
   /dedicated/v1/messages:
     post:
@@ -1044,7 +1044,7 @@ paths:
         content: |-
           Generate a model response from a conversation using the Anthropic Messages API format. Supports streaming, function tool calls, and extended thinking.
 
-          To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
+          To request successfully, it is mandatory to enter a **personal API key** (e.g. flp_XXX) value in the **Bearer Token** field.
           Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
 
           <Warning>Server-side tools are not supported in the Messages API. In `tools`, only custom/client function tools are used; non-`custom` tool types are ignored.</Warning>
@@ -1144,7 +1144,7 @@ paths:
         content: |-
           Generate a text completion from a prompt or token sequence. Supports streaming and configurable generation parameters.
 
-          To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
+          To request successfully, it is mandatory to enter a **personal API key** (e.g. flp_XXX) value in the **Bearer Token** field.
           Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
   /dedicated/v1/embeddings:
     post:
@@ -1209,7 +1209,7 @@ paths:
         content: |-
           Generate an embedding vector from input text or token sequence.
 
-          To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
+          To request successfully, it is mandatory to enter a **personal API key** (e.g. flp_XXX) value in the **Bearer Token** field.
           Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
   /dedicated/v1/tokenize:
     post:
@@ -1267,7 +1267,7 @@ paths:
         content: |-
           Convert text input into token IDs.
 
-          To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
+          To request successfully, it is mandatory to enter a **personal API key** (e.g. flp_XXX) value in the **Bearer Token** field.
           Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
   /dedicated/v1/detokenize:
     post:
@@ -1318,7 +1318,7 @@ paths:
         content: |-
           Convert a list of token IDs back into text.
 
-          To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
+          To request successfully, it is mandatory to enter a **personal API key** (e.g. flp_XXX) value in the **Bearer Token** field.
           Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
   /dedicated/v1/images/generations:
     post:
@@ -1372,7 +1372,7 @@ paths:
         content: |-
           Generate an image from a text prompt.
 
-          To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
+          To request successfully, it is mandatory to enter a **personal API key** (e.g. flp_XXX) value in the **Bearer Token** field.
           Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
   /dedicated/v1/images/edits:
     post:
@@ -1426,7 +1426,7 @@ paths:
         content: |-
           Edit an image based on a text prompt.
 
-          To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
+          To request successfully, it is mandatory to enter a **personal API key** (e.g. flp_XXX) value in the **Bearer Token** field.
           Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
   /dedicated/v1/audio/transcriptions:
     post:
@@ -1503,7 +1503,7 @@ paths:
         content: |-
           Transcribe an audio file into text.
 
-          To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
+          To request successfully, it is mandatory to enter a **personal API key** (e.g. flp_XXX) value in the **Bearer Token** field.
           Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
   /dedicated/classify:
     post:
@@ -1564,7 +1564,7 @@ paths:
         content: |-
           Classify text input into categories with per-class probabilities.
 
-          To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
+          To request successfully, it is mandatory to enter a **personal API key** (e.g. flp_XXX) value in the **Bearer Token** field.
           Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
   /v1/chat/completions:
     post:
@@ -2183,45 +2183,6 @@ paths:
         content: Classify text input into categories with per-class probabilities.
     servers:
       - url: http://localhost:8000
-  /serverless/v1/knowledge/retrieve:
-    post:
-      tags:
-        - Serverless.Knowledge
-      summary: Knowledge Retrieval
-      description: Retrieve related documents from the chosen knowledge base by similarity.
-      operationId: serverlessKnowledgeRetrieve
-      security:
-        - token: []
-      parameters:
-        - name: X-Friendli-Team
-          in: header
-          required: false
-          schema:
-            description: ID of team to run requests as (optional parameter).
-            title: X-Friendli-Team
-            type: string
-          description: ID of team to run requests as (optional parameter).
-      requestBody:
-        required: true
-        content:
-          application/json:
-            schema:
-              $ref: '#/components/schemas/ServerlessKnowledgeRetrievalBody'
-      responses:
-        '200':
-          description: Successful Response
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/ServerlessKnowledgeRetrievalSuccess'
-        '400':
-          description: Bad Request
-        '404':
-          description: Knowledge not found.
-        '422':
-          description: Unprocessable Entity
-      x-speakeasy-name-override: retrieve
-      x-speakeasy-ignore: true
   /serverless/v1/models:
     get:
       tags:
@@ -2369,7 +2330,7 @@ paths:
         content: |-
           Create an endpoint from Weights & Biases artifact.
 
-          To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
+          To request successfully, it is mandatory to enter a **personal API key** (e.g. flp_XXX) value in the **Bearer Token** field.
           Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
   /dedicated/beta/endpoint:
     post:
@@ -2436,7 +2397,7 @@ paths:
 
           Create a Dedicated Endpoint deployment for a Hugging Face or uploaded model.
 
-          To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
+          To request successfully, it is mandatory to enter a **personal API key** (e.g. flp_XXX) value in the **Bearer Token** field.
           Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
     get:
       tags:
@@ -2530,7 +2491,7 @@ paths:
 
           List Dedicated Endpoint deployments.
 
-          To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
+          To request successfully, it is mandatory to enter a **personal API key** (e.g. flp_XXX) value in the **Bearer Token** field.
           Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
   /dedicated/beta/endpoint/{endpoint_id}:
     get:
@@ -2609,7 +2570,7 @@ paths:
 
           Given an endpoint ID, return its specification.
 
-          To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
+          To request successfully, it is mandatory to enter a **personal API key** (e.g. flp_XXX) value in the **Bearer Token** field.
           Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
     put:
       tags:
@@ -2695,7 +2656,7 @@ paths:
 
           Update a Dedicated Endpoint deployment with new configuration.
 
-          To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
+          To request successfully, it is mandatory to enter a **personal API key** (e.g. flp_XXX) value in the **Bearer Token** field.
           Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
     delete:
       tags:
@@ -2756,7 +2717,7 @@ paths:
 
           Delete an endpoint.
 
-          To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
+          To request successfully, it is mandatory to enter a **personal API key** (e.g. flp_XXX) value in the **Bearer Token** field.
           Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
   /dedicated/beta/endpoint/{endpoint_id}/version:
     get:
@@ -2858,7 +2819,7 @@ paths:
 
           Given an endpoint ID, return its version history.
 
-          To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
+          To request successfully, it is mandatory to enter a **personal API key** (e.g. flp_XXX) value in the **Bearer Token** field.
           Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
   /dedicated/beta/endpoint/{endpoint_id}/status:
     get:
@@ -2925,7 +2886,7 @@ paths:
 
           Given an endpoint ID, return its current status.
 
-          To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
+          To request successfully, it is mandatory to enter a **personal API key** (e.g. flp_XXX) value in the **Bearer Token** field.
           Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
   /dedicated/beta/endpoint/{endpoint_id}/sleep:
     put:
@@ -2992,7 +2953,7 @@ paths:
 
           Put a Dedicated Endpoint to sleep mode.
 
-          To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
+          To request successfully, it is mandatory to enter a **personal API key** (e.g. flp_XXX) value in the **Bearer Token** field.
           Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
   /dedicated/beta/endpoint/{endpoint_id}/wake:
     put:
@@ -3061,7 +3022,7 @@ paths:
 
           Wake up a sleeping Dedicated Endpoint.
 
-          To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
+          To request successfully, it is mandatory to enter a **personal API key** (e.g. flp_XXX) value in the **Bearer Token** field.
           Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
   /dedicated/beta/endpoint/{endpoint_id}/terminate:
     put:
@@ -3128,7 +3089,7 @@ paths:
 
           Terminate an endpoint.
 
-          To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
+          To request successfully, it is mandatory to enter a **personal API key** (e.g. flp_XXX) value in the **Bearer Token** field.
           Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
   /dedicated/beta/endpoint/{endpoint_id}/restart:
     put:
@@ -3197,7 +3158,7 @@ paths:
 
           Restart a failed or terminated Dedicated Endpoint.
 
-          To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
+          To request successfully, it is mandatory to enter a **personal API key** (e.g. flp_XXX) value in the **Bearer Token** field.
           Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
   /dedicated/v1/instance-types:
     get:
@@ -3309,6 +3270,24 @@ paths:
                     error:
                       code: team_suspended
                       message: Your team is suspended. Contact support@friendli.ai to restore access.
+        '404':
+          description: Not Found
+          content:
+            application/json:
+              schema:
+                type: object
+                required:
+                  - error
+                properties:
+                  error:
+                    $ref: '#/components/schemas/ErrorObject'
+              examples:
+                not_found:
+                  summary: not_found
+                  value:
+                    error:
+                      code: not_found
+                      message: This resource isn't available. Check the ID and try again.
       x-speakeasy-name-override: listComputes
       x-codeSamples:
         - lang: bash
@@ -3363,7 +3342,7 @@ paths:
           - **Includes:** Every compute instance type the project in `project_id` can deploy an endpoint on.
           - **Use:** Pass a type's `id` as `compute.instance_type_id` when you create or update an endpoint.
 
-          To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
+          To request successfully, it is mandatory to enter a **personal API key** (e.g. flp_XXX) value in the **Bearer Token** field.
           Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
   /dedicated/v1/endpoints:
     post:
@@ -3533,6 +3512,24 @@ paths:
                     error:
                       code: team_gpu_limit_exceeded
                       message: This request exceeds your team's GPU limit. Contact support@friendli.ai to raise the limit.
+        '404':
+          description: Not Found
+          content:
+            application/json:
+              schema:
+                type: object
+                required:
+                  - error
+                properties:
+                  error:
+                    $ref: '#/components/schemas/ErrorObject'
+              examples:
+                not_found:
+                  summary: not_found
+                  value:
+                    error:
+                      code: not_found
+                      message: This resource isn't available. Check the ID and try again.
         '429':
           description: Too Many Requests
           content:
@@ -3890,7 +3887,7 @@ paths:
           - **Rollout:** Rolls out the first version.
           - **Check the result:** Poll [`GET /dedicated/v1/endpoints/{endpoint_id}`](/openapi/dedicated/v1/endpoint/get).
 
-          To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
+          To request successfully, it is mandatory to enter a **personal API key** (e.g. flp_XXX) value in the **Bearer Token** field.
           Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
     get:
       tags:
@@ -4033,6 +4030,24 @@ paths:
                     error:
                       code: team_suspended
                       message: Your team is suspended. Contact support@friendli.ai to restore access.
+        '404':
+          description: Not Found
+          content:
+            application/json:
+              schema:
+                type: object
+                required:
+                  - error
+                properties:
+                  error:
+                    $ref: '#/components/schemas/ErrorObject'
+              examples:
+                not_found:
+                  summary: not_found
+                  value:
+                    error:
+                      code: not_found
+                      message: This resource isn't available. Check the ID and try again.
       x-speakeasy-name-override: list
       x-mint:
         metadata:
@@ -4052,7 +4067,7 @@ paths:
           - **Includes:** The endpoints of the project `project_id`.
           - **Order:** Newest first, by `created_at`.
 
-          To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
+          To request successfully, it is mandatory to enter a **personal API key** (e.g. flp_XXX) value in the **Bearer Token** field.
           Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
   /dedicated/v1/endpoints/{endpoint_id}:
     get:
@@ -4223,7 +4238,7 @@ paths:
           - **During a rollout:** The endpoint's `desired_version_id` is the version rolling out, and the settings already show it. For what every replica still runs, call [`GET /dedicated/v1/endpoints/{endpoint_id}/versions/{version_id}`](/openapi/dedicated/v1/endpoint/get-version) with `applied_version_id`.
           - **After a failed rollout:** The endpoint's `desired_version_id` moves back to the version it ran before. If there is none, it stays on the failed version and the endpoint is `FAILED`.
 
-          To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
+          To request successfully, it is mandatory to enter a **personal API key** (e.g. flp_XXX) value in the **Bearer Token** field.
           Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
     patch:
       tags:
@@ -4676,7 +4691,7 @@ paths:
           - **Check the result:** Poll [`GET /dedicated/v1/endpoints/{endpoint_id}/versions/{version_id}`](/openapi/dedicated/v1/endpoint/get-version).
           - **If it fails:** This version ends `FAILED` and the endpoint rolls back to the version it ran before. If there is none, the endpoint ends `FAILED`.
 
-          To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
+          To request successfully, it is mandatory to enter a **personal API key** (e.g. flp_XXX) value in the **Bearer Token** field.
           Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
     delete:
       tags:
@@ -4832,7 +4847,7 @@ paths:
             - `409`: `INITIALIZING`, `RUNNING`, `UPDATING`, `SLEEPING`, `WAKING`, `STOPPING`
           - **Result:** Deletes the endpoint.
 
-          To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
+          To request successfully, it is mandatory to enter a **personal API key** (e.g. flp_XXX) value in the **Bearer Token** field.
           Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
   /dedicated/v1/endpoints/{endpoint_id}/health:
     get:
@@ -4964,7 +4979,7 @@ paths:
           - **Use:** Fast health probes, such as uptime monitors and load balancers. Returns only whether the endpoint can serve requests: `200` `OK` or `503` `UNAVAILABLE`.
           - **For details:** Call [`GET /dedicated/v1/endpoints/{endpoint_id}`](/openapi/dedicated/v1/endpoint/get) for `status`, or [`GET /dedicated/v1/endpoints/{endpoint_id}/replicas`](/openapi/dedicated/v1/endpoint/list-replicas) for each replica.
 
-          To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
+          To request successfully, it is mandatory to enter a **personal API key** (e.g. flp_XXX) value in the **Bearer Token** field.
           Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
   /dedicated/v1/endpoints/{endpoint_id}/replicas:
     get:
@@ -5158,7 +5173,7 @@ paths:
           - **Order:** Newest first, by `created_at`.
           - **During a rollout:** Lists the replicas of every version that is still running. That can be more than two versions when an update replaces a rollout in progress. Each replica's `version_id` shows which version it runs.
 
-          To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
+          To request successfully, it is mandatory to enter a **personal API key** (e.g. flp_XXX) value in the **Bearer Token** field.
           Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
   /dedicated/v1/endpoints/{endpoint_id}/policy:
     patch:
@@ -5519,7 +5534,7 @@ paths:
           - **Check the result:** Poll [`GET /dedicated/v1/endpoints/{endpoint_id}/versions/{version_id}`](/openapi/dedicated/v1/endpoint/get-version).
           - **If it fails:** This version ends `FAILED` and the endpoint rolls back to the version it ran before. If there is none, the endpoint ends `FAILED`.
 
-          To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
+          To request successfully, it is mandatory to enter a **personal API key** (e.g. flp_XXX) value in the **Bearer Token** field.
           Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
   /dedicated/v1/endpoints/{endpoint_id}/name:
     put:
@@ -5677,7 +5692,7 @@ paths:
           - **When to call:** Any time, in any status.
           - **Result:** Renames the endpoint at once.
 
-          To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
+          To request successfully, it is mandatory to enter a **personal API key** (e.g. flp_XXX) value in the **Bearer Token** field.
           Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
   /dedicated/v1/endpoints/{endpoint_id}/versions:
     get:
@@ -5875,7 +5890,7 @@ paths:
 
           - **Order:** Newest first, by `created_at`.
 
-          To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
+          To request successfully, it is mandatory to enter a **personal API key** (e.g. flp_XXX) value in the **Bearer Token** field.
           Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
   /dedicated/v1/endpoints/{endpoint_id}/versions/{version_id}:
     get:
@@ -6086,7 +6101,7 @@ paths:
           The `/dedicated/v1` Endpoint API is available to a limited audience. To request access, [contact support](mailto:support@friendli.ai). To use the previous version, see [`/dedicated/beta` Endpoint API](/openapi/dedicated/overview#endpoint).
           </Note>
 
-          To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
+          To request successfully, it is mandatory to enter a **personal API key** (e.g. flp_XXX) value in the **Bearer Token** field.
           Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
   /dedicated/v1/endpoints/{endpoint_id}/versions/{version_id}/apply:
     post:
@@ -6263,7 +6278,7 @@ paths:
           - **Check the result:** Poll [`GET /dedicated/v1/endpoints/{endpoint_id}/versions/{version_id}`](/openapi/dedicated/v1/endpoint/get-version).
           - **If it fails:** This version ends `FAILED` and the endpoint rolls back to the version it ran before. If there is none, the endpoint ends `FAILED`.
 
-          To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
+          To request successfully, it is mandatory to enter a **personal API key** (e.g. flp_XXX) value in the **Bearer Token** field.
           Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
   /dedicated/v1/endpoints/{endpoint_id}/sleep:
     post:
@@ -6432,7 +6447,7 @@ paths:
           - **Result:** Its replicas stop taking new requests at once and give requests in flight a short time to finish before cutting them off. Wake it to serve requests again.
           - **Check the result:** `202` means the request was accepted, not done. Poll [`GET /dedicated/v1/endpoints/{endpoint_id}`](/openapi/dedicated/v1/endpoint/get).
 
-          To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
+          To request successfully, it is mandatory to enter a **personal API key** (e.g. flp_XXX) value in the **Bearer Token** field.
           Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
   /dedicated/v1/endpoints/{endpoint_id}/wake:
     post:
@@ -6620,7 +6635,7 @@ paths:
           - **Check the result:** `202` means the request was accepted, not done. Poll [`GET /dedicated/v1/endpoints/{endpoint_id}`](/openapi/dedicated/v1/endpoint/get).
           - **If it fails:** This version ends `FAILED` and the endpoint rolls back to the version it ran before. If there is none, the endpoint ends `FAILED`.
 
-          To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
+          To request successfully, it is mandatory to enter a **personal API key** (e.g. flp_XXX) value in the **Bearer Token** field.
           Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
   /dedicated/v1/endpoints/{endpoint_id}/stop:
     post:
@@ -6770,7 +6785,7 @@ paths:
           - **Result:** Its replicas stop taking new requests at once and give requests in flight a short time to finish before cutting them off. Start it to serve requests again.
           - **Check the result:** `202` means the request was accepted, not done. Poll [`GET /dedicated/v1/endpoints/{endpoint_id}`](/openapi/dedicated/v1/endpoint/get).
 
-          To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
+          To request successfully, it is mandatory to enter a **personal API key** (e.g. flp_XXX) value in the **Bearer Token** field.
           Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
   /dedicated/v1/endpoints/{endpoint_id}/start:
     post:
@@ -6958,7 +6973,7 @@ paths:
           - **Check the result:** `202` means the request was accepted, not done. Poll [`GET /dedicated/v1/endpoints/{endpoint_id}`](/openapi/dedicated/v1/endpoint/get).
           - **If it fails:** The version ends `FAILED` and the endpoint ends `FAILED`; nothing rolls back. If the version's settings caused it, update or apply another version, then start.
 
-          To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
+          To request successfully, it is mandatory to enter a **personal API key** (e.g. flp_XXX) value in the **Bearer Token** field.
           Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
   /v1/team/cost:
     get:
@@ -7072,7 +7087,7 @@ paths:
 
           There may be a slight delay between usage and when it shows up in cost. If you need to call this endpoint repeatedly, wait at least 5 minutes between calls.
 
-          To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
+          To request successfully, it is mandatory to enter a **personal API key** (e.g. flp_XXX) value in the **Bearer Token** field.
           Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
   /v1/team/usage:
     get:
@@ -7271,1255 +7286,8 @@ paths:
 
           If `X-Friendli-Team` is omitted, this endpoint uses the default team configured in Friendli Suite.
 
-          To request successfully, it is mandatory to enter a **Personal API Key** (e.g. flp_XXX) value in the **Bearer Token** field.
+          To request successfully, it is mandatory to enter a **personal API key** (e.g. flp_XXX) value in the **Bearer Token** field.
           Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn how to acquire this variable and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
-  /beta/dataset:
-    post:
-      tags:
-        - Dataset
-      summary: Create a new dataset
-      description: Create a new dataset.
-      operationId: create_dataset
-      security:
-        - token: []
-      parameters:
-        - name: X-Friendli-Team
-          in: header
-          required: false
-          schema:
-            description: ID of team to run requests as (optional parameter).
-            title: X-Friendli-Team
-            type: string
-          description: ID of team to run requests as (optional parameter).
-      requestBody:
-        required: true
-        content:
-          application/json:
-            schema:
-              $ref: '#/components/schemas/CreateDatasetRequest'
-      responses:
-        '200':
-          description: OK
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/DatasetInfo'
-              examples:
-                Example:
-                  value:
-                    id: 123
-                    name: dataset-name
-                    created_at: 1705244400
-                    updated_at: 1765724399
-        '422':
-          description: Validation Error
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/HTTPValidationError'
-      x-speakeasy-name-override: createDataset
-      x-speakeasy-ignore: true
-      x-mint:
-        metadata:
-          title: Create a New Dataset
-          sidebarTitle: Create a New Dataset
-          og:title: Create a New Dataset
-          description: Create a new dataset in Friendli Suite via the API. Initialize a dataset resource to organize training and evaluation data with splits and versions.
-          og:description: Create a new dataset in Friendli Suite via the API. Initialize a dataset resource to organize training and evaluation data with splits and versions.
-        href: /openapi/dataset/create-a-new-dataset
-        content: |-
-          Create a new dataset.
-
-          To request successfully, it is required to enter a **Personal API Key** (e.g. flp_XXX) in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn more and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
-
-          <Info>
-          This API is currently in **Beta**.
-          While we strive to provide a stable and reliable experience, this feature is still under active development.
-          As a result, you may encounter unexpected behavior or limitations.
-          We encourage you to provide feedback to help us improve the feature before its official release.
-
-          - [Feature request & feedback](mailto:support@friendli.ai)
-          - [Contact support](mailto:support@friendli.ai)
-
-          </Info>
-    get:
-      tags:
-        - Dataset
-      summary: List datasets
-      description: List datasets accessible to the user.
-      operationId: list_datasets
-      security:
-        - token: []
-      parameters:
-        - name: cursor
-          in: query
-          required: false
-          schema:
-            title: Cursor
-            type: string
-            format: binary
-        - name: limit
-          in: query
-          required: false
-          schema:
-            default: 20
-            title: Limit
-            type: integer
-            maximum: 100
-            minimum: 1
-        - name: direction
-          in: query
-          required: false
-          schema:
-            title: Direction
-            enum:
-              - asc
-              - desc
-            type: string
-        - name: projectId
-          in: query
-          required: true
-          schema:
-            type: string
-            title: Projectid
-        - name: nameSearch
-          in: query
-          required: false
-          schema:
-            title: Namesearch
-            type: string
-        - name: X-Friendli-Team
-          in: header
-          required: false
-          schema:
-            description: ID of team to run requests as (optional parameter).
-            title: X-Friendli-Team
-            type: string
-          description: ID of team to run requests as (optional parameter).
-      responses:
-        '200':
-          description: OK
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/ListDatasetsResponse'
-              examples:
-                Example:
-                  value:
-                    data:
-                      - id: 123
-                        name: dataset-name
-                        created_at: 1705244400
-                        updated_at: 1765724399
-                    next_cursor: null
-        '422':
-          description: Validation Error
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/HTTPValidationError'
-      x-speakeasy-name-override: listDatasets
-      x-speakeasy-ignore: true
-      x-mint:
-        metadata:
-          title: List Datasets
-          sidebarTitle: List Datasets
-          og:title: List Datasets
-          description: List all datasets in your Friendli Suite project via the API. Returns dataset IDs, names, split counts, and creation timestamps for each entry.
-          og:description: List all datasets in your Friendli Suite project via the API. Returns dataset IDs, names, split counts, and creation timestamps for each entry.
-        href: /openapi/dataset/list-datasets
-        content: |-
-          List datasets.
-
-          To request successfully, it is required to enter a **Personal API Key** (e.g. flp_XXX) in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn more and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
-
-          <Info>
-          This API is currently in **Beta**.
-          While we strive to provide a stable and reliable experience, this feature is still under active development.
-          As a result, you may encounter unexpected behavior or limitations.
-          We encourage you to provide feedback to help us improve the feature before its official release.
-
-          - [Feature request & feedback](mailto:support@friendli.ai)
-          - [Contact support](mailto:support@friendli.ai)
-
-          </Info>
-  /beta/dataset/{dataset_id}:
-    get:
-      tags:
-        - Dataset
-      summary: Get dataset info
-      description: Get information about a specific dataset.
-      operationId: get_dataset
-      security:
-        - token: []
-      parameters:
-        - name: dataset_id
-          in: path
-          required: true
-          schema:
-            type: string
-            description: ID of the dataset to retrieve.
-            title: Dataset Id
-          description: ID of the dataset to retrieve.
-        - name: X-Friendli-Team
-          in: header
-          required: false
-          schema:
-            description: ID of team to run requests as (optional parameter).
-            title: X-Friendli-Team
-            type: string
-          description: ID of team to run requests as (optional parameter).
-      responses:
-        '200':
-          description: OK
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/DatasetInfo'
-              examples:
-                Example:
-                  value:
-                    id: 123
-                    name: dataset-name
-                    created_at: 1705244400
-                    updated_at: 1765724399
-        '422':
-          description: Validation Error
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/HTTPValidationError'
-      x-speakeasy-name-override: getDataset
-      x-speakeasy-ignore: true
-      x-mint:
-        metadata:
-          title: Get Dataset Info
-          sidebarTitle: Get Dataset Info
-          og:title: Get Dataset Info
-          description: Retrieve metadata for a Friendli dataset by ID via the API. Returns the dataset name, modality, and creation and update timestamps.
-          og:description: Retrieve metadata for a Friendli dataset by ID via the API. Returns the dataset name, modality, and creation and update timestamps.
-        href: /openapi/dataset/get-dataset-info
-        content: |-
-          Get dataset info.
-
-          To request successfully, it is required to enter a **Personal API Key** (e.g. flp_XXX) in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn more and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
-
-          <Info>
-          This API is currently in **Beta**.
-          While we strive to provide a stable and reliable experience, this feature is still under active development.
-          As a result, you may encounter unexpected behavior or limitations.
-          We encourage you to provide feedback to help us improve the feature before its official release.
-
-          - [Feature request & feedback](mailto:support@friendli.ai)
-          - [Contact support](mailto:support@friendli.ai)
-
-          </Info>
-    delete:
-      tags:
-        - Dataset
-      summary: Delete dataset
-      description: Delete a specific dataset.
-      operationId: delete_dataset
-      security:
-        - token: []
-      parameters:
-        - name: dataset_id
-          in: path
-          required: true
-          schema:
-            type: string
-            description: ID of the dataset to delete.
-            title: Dataset Id
-          description: ID of the dataset to delete.
-        - name: X-Friendli-Team
-          in: header
-          required: false
-          schema:
-            description: ID of team to run requests as (optional parameter).
-            title: X-Friendli-Team
-            type: string
-          description: ID of team to run requests as (optional parameter).
-      responses:
-        '200':
-          description: Successful Response
-          content:
-            application/json:
-              schema: {}
-        '422':
-          description: Validation Error
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/HTTPValidationError'
-      x-speakeasy-name-override: deleteDataset
-      x-speakeasy-ignore: true
-      x-mint:
-        metadata:
-          title: Delete a Dataset
-          sidebarTitle: Delete a Dataset
-          og:title: Delete a Dataset
-          description: Permanently delete a Friendli dataset by ID via the API. Removes the dataset along with all its splits, versions, and sample data.
-          og:description: Permanently delete a Friendli dataset by ID via the API. Removes the dataset along with all its splits, versions, and sample data.
-        href: /openapi/dataset/delete-dataset
-        content: |-
-          Delete a dataset.
-
-          To request successfully, it is required to enter a **Personal API Key** (e.g. flp_XXX) in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn more and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
-
-          <Info>
-          This API is currently in **Beta**.
-          While we strive to provide a stable and reliable experience, this feature is still under active development.
-          As a result, you may encounter unexpected behavior or limitations.
-          We encourage you to provide feedback to help us improve the feature before its official release.
-
-          - [Feature request & feedback](mailto:support@friendli.ai)
-          - [Contact support](mailto:support@friendli.ai)
-
-          </Info>
-  /beta/dataset/{dataset_id}/version:
-    post:
-      tags:
-        - Dataset
-      summary: Create a version
-      description: Create a version for the current state of the split.
-      operationId: create_version
-      security:
-        - token: []
-      parameters:
-        - name: dataset_id
-          in: path
-          required: true
-          schema:
-            type: string
-            description: ID of the dataset.
-            title: Dataset Id
-          description: ID of the dataset.
-        - name: comment
-          in: query
-          required: true
-          schema:
-            type: string
-            title: Comment
-        - name: X-Friendli-Team
-          in: header
-          required: false
-          schema:
-            description: ID of team to run requests as (optional parameter).
-            title: X-Friendli-Team
-            type: string
-          description: ID of team to run requests as (optional parameter).
-      responses:
-        '200':
-          description: OK
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/VersionInfo'
-        '422':
-          description: Validation Error
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/HTTPValidationError'
-      x-speakeasy-name-override: createVersion
-      x-speakeasy-ignore: true
-      x-mint:
-        metadata:
-          title: Create a New Version
-          sidebarTitle: Create a New Version
-          og:title: Create a New Version
-          description: Create a new version of a Friendli dataset via the API. Snapshot your current dataset state to track changes and enable reproducible training runs.
-          og:description: Create a new version of a Friendli dataset via the API. Snapshot your current dataset state to track changes and enable reproducible training runs.
-        href: /openapi/dataset/create-a-version
-        content: |-
-          Create a new version.
-
-          To request successfully, it is required to enter a **Personal API Key** (e.g. flp_XXX) in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn more and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
-
-          <Info>
-          This API is currently in **Beta**.
-          While we strive to provide a stable and reliable experience, this feature is still under active development.
-          As a result, you may encounter unexpected behavior or limitations.
-          We encourage you to provide feedback to help us improve the feature before its official release.
-
-          - [Feature request & feedback](mailto:support@friendli.ai)
-          - [Contact support](mailto:support@friendli.ai)
-
-          </Info>
-    get:
-      tags:
-        - Dataset
-      summary: List versions
-      description: List versions for a dataset.
-      operationId: list_versions
-      security:
-        - token: []
-      parameters:
-        - name: dataset_id
-          in: path
-          required: true
-          schema:
-            type: string
-            description: ID of the dataset.
-            title: Dataset Id
-          description: ID of the dataset.
-        - name: X-Friendli-Team
-          in: header
-          required: false
-          schema:
-            description: ID of team to run requests as (optional parameter).
-            title: X-Friendli-Team
-            type: string
-          description: ID of team to run requests as (optional parameter).
-      responses:
-        '200':
-          description: OK
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/ListVersionsResponse'
-        '422':
-          description: Validation Error
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/HTTPValidationError'
-      x-speakeasy-name-override: listVersions
-      x-speakeasy-ignore: true
-      x-mint:
-        metadata:
-          title: List Versions
-          sidebarTitle: List Versions
-          og:title: List Versions
-          description: List all versions of a Friendli dataset via the API. Returns version IDs, tags, and creation timestamps to track your dataset's revision history.
-          og:description: List all versions of a Friendli dataset via the API. Returns version IDs, tags, and creation timestamps to track your dataset's revision history.
-        href: /openapi/dataset/list-versions
-        content: |-
-          List versions.
-
-          To request successfully, it is required to enter a **Personal API Key** (e.g. flp_XXX) in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn more and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
-
-          <Info>
-          This API is currently in **Beta**.
-          While we strive to provide a stable and reliable experience, this feature is still under active development.
-          As a result, you may encounter unexpected behavior or limitations.
-          We encourage you to provide feedback to help us improve the feature before its official release.
-
-          - [Feature request & feedback](mailto:support@friendli.ai)
-          - [Contact support](mailto:support@friendli.ai)
-
-          </Info>
-  /beta/dataset/{dataset_id}/version/{version_id}:
-    get:
-      tags:
-        - Dataset
-      summary: Get version info
-      description: Get a dataset version.
-      operationId: get_version
-      security:
-        - token: []
-      parameters:
-        - name: dataset_id
-          in: path
-          required: true
-          schema:
-            type: string
-            description: ID of the dataset.
-            title: Dataset Id
-          description: ID of the dataset.
-        - name: version_id
-          in: path
-          required: true
-          schema:
-            type: string
-            description: ID of the version to get.
-            title: Version Id
-          description: ID of the version to get.
-        - name: X-Friendli-Team
-          in: header
-          required: false
-          schema:
-            description: ID of team to run requests as (optional parameter).
-            title: X-Friendli-Team
-            type: string
-          description: ID of team to run requests as (optional parameter).
-      responses:
-        '200':
-          description: OK
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/VersionInfo'
-        '422':
-          description: Validation Error
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/HTTPValidationError'
-      x-speakeasy-name-override: getVersion
-      x-speakeasy-ignore: true
-      x-mint:
-        metadata:
-          title: Get Version Info
-          sidebarTitle: Get Version Info
-          og:title: Get Version Info
-          description: Retrieve metadata for a specific version of a Friendli dataset via the API. Returns the version tag, creation date, and snapshot details.
-          og:description: Retrieve metadata for a specific version of a Friendli dataset via the API. Returns the version tag, creation date, and snapshot details.
-        href: /openapi/dataset/get-version-info
-        content: |-
-          Get version info.
-
-          To request successfully, it is required to enter a **Personal API Key** (e.g. flp_XXX) in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn more and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
-
-          <Info>
-          This API is currently in **Beta**.
-          While we strive to provide a stable and reliable experience, this feature is still under active development.
-          As a result, you may encounter unexpected behavior or limitations.
-          We encourage you to provide feedback to help us improve the feature before its official release.
-
-          - [Feature request & feedback](mailto:support@friendli.ai)
-          - [Contact support](mailto:support@friendli.ai)
-
-          </Info>
-    delete:
-      tags:
-        - Dataset
-      summary: Delete a version
-      description: Delete a version from the dataset.
-      operationId: delete_version
-      security:
-        - token: []
-      parameters:
-        - name: dataset_id
-          in: path
-          required: true
-          schema:
-            type: string
-            description: ID of the dataset.
-            title: Dataset Id
-          description: ID of the dataset.
-        - name: version_id
-          in: path
-          required: true
-          schema:
-            type: string
-            description: ID of the version to delete.
-            title: Version Id
-          description: ID of the version to delete.
-        - name: X-Friendli-Team
-          in: header
-          required: false
-          schema:
-            description: ID of team to run requests as (optional parameter).
-            title: X-Friendli-Team
-            type: string
-          description: ID of team to run requests as (optional parameter).
-      responses:
-        '200':
-          description: Successful Response
-          content:
-            application/json:
-              schema: {}
-        '422':
-          description: Validation Error
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/HTTPValidationError'
-      x-speakeasy-name-override: deleteVersion
-      x-speakeasy-ignore: true
-      x-mint:
-        metadata:
-          title: Delete a Version
-          sidebarTitle: Delete a Version
-          og:title: Delete a Version
-          description: Delete a specific version of a Friendli dataset by ID via the API. Permanently removes the version snapshot and its associated metadata.
-          og:description: Delete a specific version of a Friendli dataset by ID via the API. Permanently removes the version snapshot and its associated metadata.
-        href: /openapi/dataset/delete-a-version
-        content: |-
-          Delete a version.
-
-          To request successfully, it is required to enter a **Personal API Key** (e.g. flp_XXX) in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn more and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
-
-          <Info>
-          This API is currently in **Beta**.
-          While we strive to provide a stable and reliable experience, this feature is still under active development.
-          As a result, you may encounter unexpected behavior or limitations.
-          We encourage you to provide feedback to help us improve the feature before its official release.
-
-          - [Feature request & feedback](mailto:support@friendli.ai)
-          - [Contact support](mailto:support@friendli.ai)
-
-          </Info>
-  /beta/dataset/{dataset_id}/split:
-    post:
-      tags:
-        - Dataset
-      summary: Create a split
-      description: Create a new split in the dataset.
-      operationId: create_split
-      security:
-        - token: []
-      parameters:
-        - name: dataset_id
-          in: path
-          required: true
-          schema:
-            type: string
-            description: ID of the dataset.
-            title: Dataset Id
-          description: ID of the dataset.
-        - name: name
-          in: query
-          required: true
-          schema:
-            type: string
-            title: Name
-        - name: X-Friendli-Team
-          in: header
-          required: false
-          schema:
-            description: ID of team to run requests as (optional parameter).
-            title: X-Friendli-Team
-            type: string
-          description: ID of team to run requests as (optional parameter).
-      responses:
-        '200':
-          description: OK
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/SplitInfo'
-        '422':
-          description: Validation Error
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/HTTPValidationError'
-      x-speakeasy-name-override: createSplit
-      x-speakeasy-ignore: true
-      x-mint:
-        metadata:
-          title: Create a New Split
-          sidebarTitle: Create a New Split
-          og:title: Create a New Split
-          description: Create a new split within a Friendli dataset via the API. Use splits to organize data into training, validation, and test partitions.
-          og:description: Create a new split within a Friendli dataset via the API. Use splits to organize data into training, validation, and test partitions.
-        href: /openapi/dataset/create-a-split
-        content: |-
-          Create a new split.
-
-          To request successfully, it is required to enter a **Personal API Key** (e.g. flp_XXX) in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn more and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
-
-          <Info>
-          This API is currently in **Beta**.
-          While we strive to provide a stable and reliable experience, this feature is still under active development.
-          As a result, you may encounter unexpected behavior or limitations.
-          We encourage you to provide feedback to help us improve the feature before its official release.
-
-          - [Feature request & feedback](mailto:support@friendli.ai)
-          - [Contact support](mailto:support@friendli.ai)
-
-          </Info>
-    get:
-      tags:
-        - Dataset
-      summary: List splits
-      description: List splits in the dataset.
-      operationId: list_splits
-      security:
-        - token: []
-      parameters:
-        - name: dataset_id
-          in: path
-          required: true
-          schema:
-            type: string
-            description: ID of the dataset.
-            title: Dataset Id
-          description: ID of the dataset.
-        - name: cursor
-          in: query
-          required: false
-          schema:
-            title: Cursor
-            type: string
-            format: binary
-        - name: limit
-          in: query
-          required: false
-          schema:
-            default: 20
-            title: Limit
-            type: integer
-            maximum: 100
-            minimum: 1
-        - name: direction
-          in: query
-          required: false
-          schema:
-            title: Direction
-            enum:
-              - asc
-              - desc
-            type: string
-        - name: versionId
-          in: query
-          required: false
-          schema:
-            title: Versionid
-            type: string
-        - name: X-Friendli-Team
-          in: header
-          required: false
-          schema:
-            description: ID of team to run requests as (optional parameter).
-            title: X-Friendli-Team
-            type: string
-          description: ID of team to run requests as (optional parameter).
-      responses:
-        '200':
-          description: OK
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/ListSplitsResponse'
-        '422':
-          description: Validation Error
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/HTTPValidationError'
-      x-speakeasy-name-override: listSplits
-      x-speakeasy-ignore: true
-      x-mint:
-        metadata:
-          title: List Splits
-          sidebarTitle: List Splits
-          og:title: List Splits
-          description: List all splits within a Friendli dataset via the API. Returns split IDs, names, and sample counts for training, validation, and test partitions.
-          og:description: List all splits within a Friendli dataset via the API. Returns split IDs, names, and sample counts for training, validation, and test partitions.
-        href: /openapi/dataset/list-splits
-        content: |-
-          List splits.
-
-          To request successfully, it is required to enter a **Personal API Key** (e.g. flp_XXX) in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn more and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
-
-          <Info>
-          This API is currently in **Beta**.
-          While we strive to provide a stable and reliable experience, this feature is still under active development.
-          As a result, you may encounter unexpected behavior or limitations.
-          We encourage you to provide feedback to help us improve the feature before its official release.
-
-          - [Feature request & feedback](mailto:support@friendli.ai)
-          - [Contact support](mailto:support@friendli.ai)
-
-          </Info>
-  /beta/dataset/{dataset_id}/split/{split_id}:
-    get:
-      tags:
-        - Dataset
-      summary: Get split info
-      description: Get information about a specific split.
-      operationId: get_split
-      security:
-        - token: []
-      parameters:
-        - name: dataset_id
-          in: path
-          required: true
-          schema:
-            type: string
-            description: ID of the dataset.
-            title: Dataset Id
-          description: ID of the dataset.
-        - name: split_id
-          in: path
-          required: true
-          schema:
-            type: string
-            description: ID of the split.
-            title: Split Id
-          description: ID of the split.
-        - name: X-Friendli-Team
-          in: header
-          required: false
-          schema:
-            description: ID of team to run requests as (optional parameter).
-            title: X-Friendli-Team
-            type: string
-          description: ID of team to run requests as (optional parameter).
-      responses:
-        '200':
-          description: OK
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/SplitInfo'
-        '422':
-          description: Validation Error
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/HTTPValidationError'
-      x-speakeasy-name-override: getSplit
-      x-speakeasy-ignore: true
-      x-mint:
-        metadata:
-          title: Get Split Info
-          sidebarTitle: Get Split Info
-          og:title: Get Split Info
-          description: Retrieve metadata for a specific split within a Friendli dataset via the API. Returns the split name, sample count, and creation timestamp.
-          og:description: Retrieve metadata for a specific split within a Friendli dataset via the API. Returns the split name, sample count, and creation timestamp.
-        href: /openapi/dataset/get-split-info
-        content: |-
-          Get split info.
-
-          To request successfully, it is required to enter a **Personal API Key** (e.g. flp_XXX) in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn more and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
-
-          <Info>
-          This API is currently in **Beta**.
-          While we strive to provide a stable and reliable experience, this feature is still under active development.
-          As a result, you may encounter unexpected behavior or limitations.
-          We encourage you to provide feedback to help us improve the feature before its official release.
-
-          - [Feature request & feedback](mailto:support@friendli.ai)
-          - [Contact support](mailto:support@friendli.ai)
-
-          </Info>
-    delete:
-      tags:
-        - Dataset
-      summary: Delete split
-      description: Delete a specific split.
-      operationId: delete_split
-      security:
-        - token: []
-      parameters:
-        - name: dataset_id
-          in: path
-          required: true
-          schema:
-            type: string
-            description: ID of the dataset.
-            title: Dataset Id
-          description: ID of the dataset.
-        - name: split_id
-          in: path
-          required: true
-          schema:
-            type: string
-            description: ID of the split.
-            title: Split Id
-          description: ID of the split.
-        - name: X-Friendli-Team
-          in: header
-          required: false
-          schema:
-            description: ID of team to run requests as (optional parameter).
-            title: X-Friendli-Team
-            type: string
-          description: ID of team to run requests as (optional parameter).
-      responses:
-        '200':
-          description: Successful Response
-          content:
-            application/json:
-              schema: {}
-        '404':
-          description: Dataset or split not found.
-        '422':
-          description: Validation Error
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/HTTPValidationError'
-      x-speakeasy-name-override: deleteSplit
-      x-speakeasy-ignore: true
-      x-mint:
-        metadata:
-          title: Delete a Split
-          sidebarTitle: Delete a Split
-          og:title: Delete a Split
-          description: Delete a split from a Friendli dataset by ID via the API. Permanently removes the split and all sample data it contains from the dataset.
-          og:description: Delete a split from a Friendli dataset by ID via the API. Permanently removes the split and all sample data it contains from the dataset.
-        href: /openapi/dataset/delete-split
-        content: |-
-          Delete a split.
-
-          To request successfully, it is required to enter a **Personal API Key** (e.g. flp_XXX) in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn more and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
-
-          <Info>
-          This API is currently in **Beta**.
-          While we strive to provide a stable and reliable experience, this feature is still under active development.
-          As a result, you may encounter unexpected behavior or limitations.
-          We encourage you to provide feedback to help us improve the feature before its official release.
-
-          - [Feature request & feedback](mailto:support@friendli.ai)
-          - [Contact support](mailto:support@friendli.ai)
-
-          </Info>
-  /beta/dataset/{dataset_id}/split/{split_id}/sample:
-    post:
-      tags:
-        - Dataset
-      summary: Add samples
-      description: Add samples to the split.
-      operationId: add_samples
-      security:
-        - token: []
-      parameters:
-        - name: dataset_id
-          in: path
-          required: true
-          schema:
-            type: string
-            description: ID of the dataset.
-            title: Dataset Id
-          description: ID of the dataset.
-        - name: split_id
-          in: path
-          required: true
-          schema:
-            type: string
-            description: ID of the split.
-            title: Split Id
-          description: ID of the split.
-        - name: X-Friendli-Team
-          in: header
-          required: false
-          schema:
-            description: ID of team to run requests as (optional parameter).
-            title: X-Friendli-Team
-            type: string
-          description: ID of team to run requests as (optional parameter).
-      requestBody:
-        required: true
-        content:
-          application/json:
-            schema:
-              type: array
-              items:
-                type: string
-              title: Samples
-      responses:
-        '200':
-          description: OK
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/AddSamplesResponse'
-        '422':
-          description: Validation Error
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/HTTPValidationError'
-      x-speakeasy-name-override: addSamples
-      x-speakeasy-ignore: true
-      x-mint:
-        metadata:
-          title: Add Samples
-          sidebarTitle: Add Samples
-          og:title: Add Samples
-          description: Add new data samples to an existing Friendli dataset split via the API. Append training or evaluation data entries to your dataset programmatically.
-          og:description: Add new data samples to an existing Friendli dataset split via the API. Append training or evaluation data entries to your dataset programmatically.
-        href: /openapi/dataset/add-samples
-        content: |-
-          Add samples to dataset.
-
-          To request successfully, it is required to enter a **Personal API Key** (e.g. flp_XXX) in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn more and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
-
-          <Info>
-          This API is currently in **Beta**.
-          While we strive to provide a stable and reliable experience, this feature is still under active development.
-          As a result, you may encounter unexpected behavior or limitations.
-          We encourage you to provide feedback to help us improve the feature before its official release.
-
-          - [Feature request & feedback](mailto:support@friendli.ai)
-          - [Contact support](mailto:support@friendli.ai)
-
-          </Info>
-    get:
-      tags:
-        - Dataset
-      summary: List samples
-      description: List samples from the split.
-      operationId: list_samples
-      security:
-        - token: []
-      parameters:
-        - name: dataset_id
-          in: path
-          required: true
-          schema:
-            type: string
-            description: ID of the dataset.
-            title: Dataset Id
-          description: ID of the dataset.
-        - name: split_id
-          in: path
-          required: true
-          schema:
-            type: string
-            description: ID of the split.
-            title: Split Id
-          description: ID of the split.
-        - name: cursor
-          in: query
-          required: false
-          schema:
-            title: Cursor
-            type: string
-            format: binary
-        - name: limit
-          in: query
-          required: false
-          schema:
-            default: 20
-            title: Limit
-            type: integer
-            maximum: 100
-            minimum: 1
-        - name: direction
-          in: query
-          required: false
-          schema:
-            title: Direction
-            enum:
-              - asc
-              - desc
-            type: string
-        - name: versionId
-          in: query
-          required: false
-          schema:
-            title: Versionid
-            type: string
-        - name: X-Friendli-Team
-          in: header
-          required: false
-          schema:
-            description: ID of team to run requests as (optional parameter).
-            title: X-Friendli-Team
-            type: string
-          description: ID of team to run requests as (optional parameter).
-      responses:
-        '200':
-          description: OK
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/ListSamplesResponse'
-        '404':
-          description: Not Found
-        '422':
-          description: Validation Error
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/HTTPValidationError'
-      x-speakeasy-name-override: listSamples
-      x-speakeasy-ignore: true
-      x-mint:
-        metadata:
-          title: List Samples
-          sidebarTitle: List Samples
-          og:title: List Samples
-          description: List data samples in a Friendli dataset split via the API. Paginate through training or evaluation entries with sample IDs and content previews.
-          og:description: List data samples in a Friendli dataset split via the API. Paginate through training or evaluation entries with sample IDs and content previews.
-        href: /openapi/dataset/list-samples
-        content: |-
-          List samples.
-
-          To request successfully, it is required to enter a **Personal API Key** (e.g. flp_XXX) in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn more and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
-
-          <Info>
-          This API is currently in **Beta**.
-          While we strive to provide a stable and reliable experience, this feature is still under active development.
-          As a result, you may encounter unexpected behavior or limitations.
-          We encourage you to provide feedback to help us improve the feature before its official release.
-
-          - [Feature request & feedback](mailto:support@friendli.ai)
-          - [Contact support](mailto:support@friendli.ai)
-
-          </Info>
-    put:
-      tags:
-        - Dataset
-      summary: Update samples
-      description: Update samples as raw file.
-      operationId: upload_raw_samples
-      security:
-        - token: []
-      parameters:
-        - name: dataset_id
-          in: path
-          required: true
-          schema:
-            type: string
-            description: ID of the dataset.
-            title: Dataset Id
-          description: ID of the dataset.
-        - name: split_id
-          in: path
-          required: true
-          schema:
-            type: string
-            description: ID of the split.
-            title: Split Id
-          description: ID of the split.
-        - name: X-Friendli-Team
-          in: header
-          required: false
-          schema:
-            description: ID of team to run requests as (optional parameter).
-            title: X-Friendli-Team
-            type: string
-          description: ID of team to run requests as (optional parameter).
-      requestBody:
-        required: true
-        content:
-          multipart/form-data:
-            schema:
-              $ref: '#/components/schemas/Body_upload_raw_samples'
-      responses:
-        '200':
-          description: Successful Response
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/AddSamplesResponse'
-        '422':
-          description: Validation Error
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/HTTPValidationError'
-      x-speakeasy-name-override: updateSamples
-      x-speakeasy-ignore: true
-      x-mint:
-        metadata:
-          title: Update Samples
-          sidebarTitle: Update Samples
-          og:title: Update Samples
-          description: Update existing data samples in a Friendli dataset split via the API. Modify sample content by ID without deleting and re-adding entries.
-          og:description: Update existing data samples in a Friendli dataset split via the API. Modify sample content by ID without deleting and re-adding entries.
-        href: /openapi/dataset/update-samples
-        content: |-
-          Update samples.
-
-          To request successfully, it is required to enter a **Personal API Key** (e.g. flp_XXX) in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn more and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
-
-          <Info>
-          This API is currently in **Beta**.
-          While we strive to provide a stable and reliable experience, this feature is still under active development.
-          As a result, you may encounter unexpected behavior or limitations.
-          We encourage you to provide feedback to help us improve the feature before its official release.
-
-          - [Feature request & feedback](mailto:support@friendli.ai)
-          - [Contact support](mailto:support@friendli.ai)
-
-          </Info>
-  /beta/dataset/{dataset_id}/split/{split_id}/sample/delete:
-    post:
-      tags:
-        - Dataset
-      summary: Delete samples
-      description: Delete samples from the split.
-      operationId: delete_samples
-      security:
-        - token: []
-      parameters:
-        - name: dataset_id
-          in: path
-          required: true
-          schema:
-            type: string
-            description: ID of the dataset.
-            title: Dataset Id
-          description: ID of the dataset.
-        - name: split_id
-          in: path
-          required: true
-          schema:
-            type: string
-            description: ID of the split.
-            title: Split Id
-          description: ID of the split.
-        - name: X-Friendli-Team
-          in: header
-          required: false
-          schema:
-            description: ID of team to run requests as (optional parameter).
-            title: X-Friendli-Team
-            type: string
-          description: ID of team to run requests as (optional parameter).
-      requestBody:
-        required: true
-        content:
-          application/json:
-            schema:
-              type: array
-              items:
-                anyOf:
-                  - type: string
-                  - type: integer
-              title: Sampleids
-      responses:
-        '200':
-          description: Successful Response
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/DeleteSamplesResponse'
-        '422':
-          description: Validation Error
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/HTTPValidationError'
-      x-speakeasy-name-override: deleteSamples
-      x-speakeasy-ignore: true
-      x-mint:
-        metadata:
-          title: Delete Samples
-          sidebarTitle: Delete Samples
-          og:title: Delete Samples
-          description: Delete specific data samples from a Friendli dataset split via the API. Remove individual entries by sample ID from your training or evaluation data.
-          og:description: Delete specific data samples from a Friendli dataset split via the API. Remove individual entries by sample ID from your training or evaluation data.
-        href: /openapi/dataset/delete-samples
-        content: |-
-          Delete samples.
-
-          To request successfully, it is required to enter a **Personal API Key** (e.g. flp_XXX) in the **Bearer Token** field.
-          Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn more and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
-
-          <Info>
-          This API is currently in **Beta**.
-          While we strive to provide a stable and reliable experience, this feature is still under active development.
-          As a result, you may encounter unexpected behavior or limitations.
-          We encourage you to provide feedback to help us improve the feature before its official release.
-
-          - [Feature request & feedback](mailto:support@friendli.ai)
-          - [Contact support](mailto:support@friendli.ai)
-
-          </Info>
   /beta/file:
     post:
       tags:
@@ -8572,7 +7340,7 @@ paths:
         content: |-
           Initiate file upload.
 
-          To request successfully, it is required to enter a **Personal API Key** (e.g. flp_XXX) in the **Bearer Token** field.
+          To request successfully, it is required to enter a **personal API key** (e.g. flp_XXX) in the **Bearer Token** field.
           Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn more and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
 
           <Info>
@@ -8636,7 +7404,7 @@ paths:
         content: |-
           Complete file upload.
 
-          To request successfully, it is required to enter a **Personal API Key** (e.g. flp_XXX) in the **Bearer Token** field.
+          To request successfully, it is required to enter a **personal API key** (e.g. flp_XXX) in the **Bearer Token** field.
           Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn more and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
 
           <Info>
@@ -8712,7 +7480,7 @@ paths:
         content: |-
           Get file info.
 
-          To request successfully, it is required to enter a **Personal API Key** (e.g. flp_XXX) in the **Bearer Token** field.
+          To request successfully, it is required to enter a **personal API key** (e.g. flp_XXX) in the **Bearer Token** field.
           Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn more and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
 
           <Info>
@@ -8783,7 +7551,7 @@ paths:
         content: |-
           Get file download URL.
 
-          To request successfully, it is required to enter a **Personal API Key** (e.g. flp_XXX) in the **Bearer Token** field.
+          To request successfully, it is required to enter a **personal API key** (e.g. flp_XXX) in the **Bearer Token** field.
           Refer to the [authentication section](/openapi/introduction#authentication) on our introduction page to learn more and [visit here](https://friendli.ai/suite/~/setting/keys) to generate your API key.
 
           <Info>
@@ -8823,24 +7591,6 @@ components:
         - DELETED
       title: AccountFileStatus
       description: AccountFile status.
-    AddSamplesResponse:
-      properties:
-        samples:
-          items:
-            prefixItems:
-              - type: string
-              - type: string
-            type: array
-            maxItems: 2
-            minItems: 2
-          type: array
-          title: Samples
-          description: List of sample IDs that were added to the dataset.
-      type: object
-      required:
-        - samples
-      title: AddSamplesResponse
-      description: Add samples response.
     ApplyDedicatedEndpointVersionResponse:
       properties:
         previous_desired_version_id:
@@ -9170,17 +7920,6 @@ components:
         - num_classes
         - probs
       title: BaseClassificationData
-    Body_upload_raw_samples:
-      properties:
-        file:
-          type: string
-          format: binary
-          title: File
-          description: File to update samples.
-      type: object
-      required:
-        - file
-      title: Body_upload_raw_samples
     CapacityType:
       type: string
       enum:
@@ -12013,26 +10752,6 @@ components:
         - total
       title: CostResult
       description: Cost result for a single line item.
-    CreateDatasetRequest:
-      properties:
-        name:
-          type: string
-          title: Name
-          description: Name of the dataset.
-        projectId:
-          type: string
-          title: Projectid
-          description: ID of the project.
-        modality:
-          $ref: '#/components/schemas/DedicatedDatasetModality'
-          description: Modality of the dataset.
-      type: object
-      required:
-        - name
-        - projectId
-        - modality
-      title: CreateDatasetRequest
-      description: Create dataset request.
     CreateDedicatedEndpointBody:
       properties:
         project_id:
@@ -12125,36 +10844,6 @@ components:
         - created_at
         - desired_version_id
       title: CreateDedicatedEndpointResponse
-    DatasetInfo:
-      properties:
-        id:
-          type: string
-          title: Id
-          description: ID of the dataset.
-        name:
-          type: string
-          title: Name
-          description: Name of the dataset.
-        createdAt:
-          type: integer
-          title: Createdat
-          description: Unix timestamp (in seconds) of when the dataset was created.
-        updatedAt:
-          type: integer
-          title: Updatedat
-          description: Unix timestamp (in seconds) of when the dataset was last modified.
-        modality:
-          $ref: '#/components/schemas/DedicatedDatasetModality'
-          description: Modality of the dataset.
-      type: object
-      required:
-        - id
-        - name
-        - createdAt
-        - updatedAt
-        - modality
-      title: DatasetInfo
-      description: Dataset info.
     DedicatedAudioTranscriptionBody:
       properties:
         model:
@@ -12574,32 +11263,6 @@ components:
         - results
         - has_more
       title: DedicatedComputeTypeListResponse
-    DedicatedDatasetModality:
-      properties:
-        input_modals:
-          items:
-            $ref: '#/components/schemas/DedicatedDatasetModalityType'
-          type: array
-          title: Input Modals
-          default: []
-        output_modals:
-          items:
-            $ref: '#/components/schemas/DedicatedDatasetModalityType'
-          type: array
-          title: Output Modals
-          default: []
-      type: object
-      title: DedicatedDatasetModality
-      description: Dataset modality.
-    DedicatedDatasetModalityType:
-      type: string
-      enum:
-        - VIDEO
-        - IMAGE
-        - AUDIO
-        - TEXT
-      title: DedicatedDatasetModalityType
-      description: Modality type.
     DedicatedDetokenizationBody:
       properties:
         model:
@@ -14212,19 +12875,6 @@ components:
         Default sampling parameters applied when the request omits them.
 
         These are the resolved values used at inference time.
-    DeleteSamplesResponse:
-      properties:
-        sampleIds:
-          items:
-            type: string
-          type: array
-          title: Sampleids
-          description: List of sample IDs that were deleted from the dataset.
-      type: object
-      required:
-        - sampleIds
-      title: DeleteSamplesResponse
-      description: Delete samples response.
     EmbeddingObject:
       properties:
         index:
@@ -14817,110 +13467,6 @@ components:
         - reasoning_details
       title: InterleavedField
       description: Field name where interleaved reasoning content appears in the response.
-    KnowledgeRetrievedChunk:
-      properties:
-        text:
-          type: string
-          title: Text
-          description: Retrieved text matching the search query.
-        score:
-          type: number
-          title: Score
-          description: Numerical relevance score of the retrieved result.
-        contentChunkId:
-          type: string
-          title: Content Chunk Id
-          description: ID of specific text segment.
-        contentId:
-          type: string
-          title: Content Id
-          description: ID of content in knowledge-base.
-      type: object
-      required:
-        - text
-        - score
-        - contentChunkId
-        - contentId
-      title: KnowledgeRetrievedChunk
-      description: Knowledge retrieved chunk.
-    ListDatasetsResponse:
-      properties:
-        data:
-          items:
-            $ref: '#/components/schemas/DatasetInfo'
-          type: array
-          title: Data
-          description: List of items.
-        nextCursor:
-          anyOf:
-            - type: string
-              format: binary
-            - type: 'null'
-          title: Nextcursor
-          description: Next cursor to use for pagination. `None` indicates no more items to fetch.
-      type: object
-      required:
-        - data
-      title: ListDatasetsResponse
-      description: List datasets response.
-    ListSamplesResponse:
-      properties:
-        data:
-          items:
-            prefixItems:
-              - type: string
-              - type: string
-            type: array
-            maxItems: 2
-            minItems: 2
-          type: array
-          title: Data
-          description: List of items.
-        nextCursor:
-          anyOf:
-            - type: string
-              format: binary
-            - type: 'null'
-          title: Nextcursor
-          description: Next cursor to use for pagination. `None` indicates no more items to fetch.
-      type: object
-      required:
-        - data
-      title: ListSamplesResponse
-      description: List samples response.
-    ListSplitsResponse:
-      properties:
-        data:
-          items:
-            $ref: '#/components/schemas/SplitInfo'
-          type: array
-          title: Data
-          description: List of items.
-        nextCursor:
-          anyOf:
-            - type: string
-              format: binary
-            - type: 'null'
-          title: Nextcursor
-          description: Next cursor to use for pagination. `None` indicates no more items to fetch.
-      type: object
-      required:
-        - data
-      title: ListSplitsResponse
-      description: List splits response.
-    ListVersionsResponse:
-      properties:
-        versions:
-          items:
-            $ref: '#/components/schemas/VersionInfo'
-          type: array
-          title: Versions
-          description: List of versions.
-      type: object
-      required:
-        - versions
-      title: ListVersionsResponse
-      description: List versions response.
     LoggingSettings:
       properties:
         content:
@@ -18883,48 +17429,6 @@ components:
       required:
         - text
       title: ServerlessDetokenizationSuccess
-    ServerlessKnowledgeRetrievalBody:
-      properties:
-        query:
-          type: string
-          title: Query
-          description: A text string used to find relevant information within the knowledge-base.
-          examples:
-            - Chicken dinner
-        k:
-          type: integer
-          title: K
-          description: Maximum number of top-ranked knowledge-base entries to return in results.
-          examples:
-            - 1
-        knowledgeIds:
-          items:
-            type: string
-          type: array
-          title: Knowledge Ids
-          description: A List of knowledge-base IDs. For now, only one knowledge-base is supported.
-          examples:
-            - - knowledge-base-id-1
-      type: object
-      required:
-        - query
-        - k
-        - knowledgeIds
-      title: ServerlessKnowledgeRetrievalBody
-      description: Knowledge retrieval request.
-    ServerlessKnowledgeRetrievalSuccess:
-      properties:
-        results:
-          items:
-            $ref: '#/components/schemas/KnowledgeRetrievedChunk'
-          type: array
-          title: Results
-          description: A list of result.
-      type: object
-      required:
-        - results
-      title: ServerlessKnowledgeRetrievalSuccess
-      description: Knowledge retrieval response.
     ServerlessMessagesBody:
       properties:
         messages:
@@ -19417,32 +17921,6 @@ components:
 
         See [Speculative Decoding](/guides/dedicated-endpoints/speculative-decoding)
         for details on each type.
-    SplitInfo:
-      properties:
-        id:
-          type: string
-          title: Id
-          description: ID of the split.
-        name:
-          type: string
-          title: Name
-          description: Name of the split.
-        createdAt:
-          type: integer
-          title: Createdat
-          description: Unix timestamp (in seconds) of when the split was created.
-        updatedAt:
-          type: integer
-          title: Updatedat
-          description: Unix timestamp (in seconds) of when the split was last modified.
-      type: object
-      required:
-        - id
-        - name
-        - createdAt
-        - updatedAt
-      title: SplitInfo
-      description: Split info.
     StreamOptions:
       properties:
         include_usage:
@@ -20267,27 +18745,6 @@ components:
         - msg
         - type
       title: ValidationError
-    VersionInfo:
-      properties:
-        id:
-          type: string
-          title: Id
-          description: ID of the version.
-        comment:
-          type: string
-          title: Comment
-          description: Comment for the version.
-        createdAt:
-          type: integer
-          title: Createdat
-          description: Unix timestamp (in seconds) of when the version was created.
-      type: object
-      required:
-        - id
-        - comment
-        - createdAt
-      title: VersionInfo
-      description: Version info.
     VideoContent:
       properties:
         type:
@@ -20354,7 +18811,7 @@ components:
     token:
       type: http
       description: |-
-        When using Friendli Suite API, you need to provide a **Personal API Key** (e.g. flp_XXX) as a Bearer token for authentication and authorization purposes.
+        When using Friendli Suite API, you need to provide a **personal API key** (e.g. flp_XXX) as a Bearer token for authentication and authorization purposes.
 
         For more detailed information, please refer [here](https://friendli.ai/docs/openapi/introduction#authentication).
       scheme: bearer
@@ -20368,7 +18825,6 @@ tags:
   - name: Serverless.Token
   - name: Serverless.Audio
   - name: Serverless.Model
-  - name: Serverless.Knowledge
   - name: Dedicated.Chat
   - name: Dedicated.Responses
   - name: Dedicated.Messages
@@ -20390,7 +18846,6 @@ tags:
   - name: Container.Audio
   - name: Cost
   - name: Usage
-  - name: Dataset
   - name: File
 
 x-speakeasy-retries:
