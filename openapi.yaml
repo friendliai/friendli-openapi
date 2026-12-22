@@ -2392,7 +2392,7 @@ paths:
           <Note>
           **Preview Available**
 
-          The new `/dedicated/v1` Endpoint API is available to a limited audience. To learn more, see [Endpoint Preview](/openapi/dedicated/overview#endpoint-preview).
+          The new `/dedicated/v1` Endpoint API is available to a limited audience. To learn more, see [Endpoint Preview](/openapi/management/overview#endpoint-preview).
           </Note>
 
           Create a Dedicated Endpoint deployment for a Hugging Face or uploaded model.
@@ -2486,7 +2486,7 @@ paths:
           <Note>
           **Preview Available**
 
-          The new `/dedicated/v1` Endpoint API is available to a limited audience. To learn more, see [Endpoint Preview](/openapi/dedicated/overview#endpoint-preview).
+          The new `/dedicated/v1` Endpoint API is available to a limited audience. To learn more, see [Endpoint Preview](/openapi/management/overview#endpoint-preview).
           </Note>
 
           List Dedicated Endpoint deployments.
@@ -2565,7 +2565,7 @@ paths:
           <Note>
           **Preview Available**
 
-          The new `/dedicated/v1` Endpoint API is available to a limited audience. To learn more, see [Endpoint Preview](/openapi/dedicated/overview#endpoint-preview).
+          The new `/dedicated/v1` Endpoint API is available to a limited audience. To learn more, see [Endpoint Preview](/openapi/management/overview#endpoint-preview).
           </Note>
 
           Given an endpoint ID, return its specification.
@@ -2651,7 +2651,7 @@ paths:
           <Note>
           **Preview Available**
 
-          The new `/dedicated/v1` Endpoint API is available to a limited audience. To learn more, see [Endpoint Preview](/openapi/dedicated/overview#endpoint-preview).
+          The new `/dedicated/v1` Endpoint API is available to a limited audience. To learn more, see [Endpoint Preview](/openapi/management/overview#endpoint-preview).
           </Note>
 
           Update a Dedicated Endpoint deployment with new configuration.
@@ -2712,7 +2712,7 @@ paths:
           <Note>
           **Preview Available**
 
-          The new `/dedicated/v1` Endpoint API is available to a limited audience. To learn more, see [Endpoint Preview](/openapi/dedicated/overview#endpoint-preview).
+          The new `/dedicated/v1` Endpoint API is available to a limited audience. To learn more, see [Endpoint Preview](/openapi/management/overview#endpoint-preview).
           </Note>
 
           Delete an endpoint.
@@ -2814,7 +2814,7 @@ paths:
           <Note>
           **Preview Available**
 
-          The new `/dedicated/v1` Endpoint API is available to a limited audience. To learn more, see [Endpoint Preview](/openapi/dedicated/overview#endpoint-preview).
+          The new `/dedicated/v1` Endpoint API is available to a limited audience. To learn more, see [Endpoint Preview](/openapi/management/overview#endpoint-preview).
           </Note>
 
           Given an endpoint ID, return its version history.
@@ -2881,7 +2881,7 @@ paths:
           <Note>
           **Preview Available**
 
-          The new `/dedicated/v1` Endpoint API is available to a limited audience. To learn more, see [Endpoint Preview](/openapi/dedicated/overview#endpoint-preview).
+          The new `/dedicated/v1` Endpoint API is available to a limited audience. To learn more, see [Endpoint Preview](/openapi/management/overview#endpoint-preview).
           </Note>
 
           Given an endpoint ID, return its current status.
@@ -2948,7 +2948,7 @@ paths:
           <Note>
           **Preview Available**
 
-          The new `/dedicated/v1` Endpoint API is available to a limited audience. To learn more, see [Endpoint Preview](/openapi/dedicated/overview#endpoint-preview).
+          The new `/dedicated/v1` Endpoint API is available to a limited audience. To learn more, see [Endpoint Preview](/openapi/management/overview#endpoint-preview).
           </Note>
 
           Put a Dedicated Endpoint to sleep mode.
@@ -3017,7 +3017,7 @@ paths:
           <Note>
           **Preview Available**
 
-          The new `/dedicated/v1` Endpoint API is available to a limited audience. To learn more, see [Endpoint Preview](/openapi/dedicated/overview#endpoint-preview).
+          The new `/dedicated/v1` Endpoint API is available to a limited audience. To learn more, see [Endpoint Preview](/openapi/management/overview#endpoint-preview).
           </Note>
 
           Wake up a sleeping Dedicated Endpoint.
@@ -3084,7 +3084,7 @@ paths:
           <Note>
           **Preview Available**
 
-          The new `/dedicated/v1` Endpoint API is available to a limited audience. To learn more, see [Endpoint Preview](/openapi/dedicated/overview#endpoint-preview).
+          The new `/dedicated/v1` Endpoint API is available to a limited audience. To learn more, see [Endpoint Preview](/openapi/management/overview#endpoint-preview).
           </Note>
 
           Terminate an endpoint.
@@ -3153,7 +3153,7 @@ paths:
           <Note>
           **Preview Available**
 
-          The new `/dedicated/v1` Endpoint API is available to a limited audience. To learn more, see [Endpoint Preview](/openapi/dedicated/overview#endpoint-preview).
+          The new `/dedicated/v1` Endpoint API is available to a limited audience. To learn more, see [Endpoint Preview](/openapi/management/overview#endpoint-preview).
           </Note>
 
           Restart a failed or terminated Dedicated Endpoint.
@@ -3252,6 +3252,12 @@ paths:
                   error:
                     $ref: '#/components/schemas/ErrorObject'
               examples:
+                insufficient_permissions:
+                  summary: insufficient_permissions
+                  value:
+                    error:
+                      code: insufficient_permissions
+                      message: You can't make this request with your current permissions. Check your API key or your role in the team.
                 permission_denied:
                   summary: permission_denied
                   value:
@@ -3336,7 +3342,7 @@ paths:
           <Note>
           **Limited Preview**
 
-          The `/dedicated/v1` Endpoint API is available to a limited audience. To request access, [contact support](mailto:support@friendli.ai). To use the previous version, see [`/dedicated/beta` Endpoint API](/openapi/dedicated/overview#endpoint).
+          The `/dedicated/v1` Endpoint API is available to a limited audience. To request access, [contact support](mailto:support@friendli.ai). To use the previous version, see [`/dedicated/beta` Endpoint API](/openapi/management/overview#endpoint).
           </Note>
 
           - **Includes:** Every compute instance type the project in `project_id` can deploy an endpoint on.
@@ -3476,6 +3482,12 @@ paths:
                   error:
                     $ref: '#/components/schemas/ErrorObject'
               examples:
+                insufficient_permissions:
+                  summary: insufficient_permissions
+                  value:
+                    error:
+                      code: insufficient_permissions
+                      message: You can't make this request with your current permissions. Check your API key or your role in the team.
                 permission_denied:
                   summary: permission_denied
                   value:
@@ -3880,7 +3892,7 @@ paths:
           <Note>
           **Limited Preview**
 
-          The `/dedicated/v1` Endpoint API is available to a limited audience. To request access, [contact support](mailto:support@friendli.ai). To use the previous version, see [`/dedicated/beta` Endpoint API](/openapi/dedicated/overview#endpoint).
+          The `/dedicated/v1` Endpoint API is available to a limited audience. To request access, [contact support](mailto:support@friendli.ai). To use the previous version, see [`/dedicated/beta` Endpoint API](/openapi/management/overview#endpoint).
           </Note>
 
           - **Version:** Creates the endpoint in `project_id`, together with its first version built from the request body. The response returns the first version's ID as `desired_version_id`.
@@ -4012,6 +4024,12 @@ paths:
                   error:
                     $ref: '#/components/schemas/ErrorObject'
               examples:
+                insufficient_permissions:
+                  summary: insufficient_permissions
+                  value:
+                    error:
+                      code: insufficient_permissions
+                      message: You can't make this request with your current permissions. Check your API key or your role in the team.
                 permission_denied:
                   summary: permission_denied
                   value:
@@ -4061,7 +4079,7 @@ paths:
           <Note>
           **Limited Preview**
 
-          The `/dedicated/v1` Endpoint API is available to a limited audience. To request access, [contact support](mailto:support@friendli.ai). To use the previous version, see [`/dedicated/beta` Endpoint API](/openapi/dedicated/overview#endpoint).
+          The `/dedicated/v1` Endpoint API is available to a limited audience. To request access, [contact support](mailto:support@friendli.ai). To use the previous version, see [`/dedicated/beta` Endpoint API](/openapi/management/overview#endpoint).
           </Note>
 
           - **Includes:** The endpoints of the project `project_id`.
@@ -4181,6 +4199,12 @@ paths:
                   error:
                     $ref: '#/components/schemas/ErrorObject'
               examples:
+                insufficient_permissions:
+                  summary: insufficient_permissions
+                  value:
+                    error:
+                      code: insufficient_permissions
+                      message: You can't make this request with your current permissions. Check your API key or your role in the team.
                 permission_denied:
                   summary: permission_denied
                   value:
@@ -4230,7 +4254,7 @@ paths:
           <Note>
           **Limited Preview**
 
-          The `/dedicated/v1` Endpoint API is available to a limited audience. To request access, [contact support](mailto:support@friendli.ai). To use the previous version, see [`/dedicated/beta` Endpoint API](/openapi/dedicated/overview#endpoint).
+          The `/dedicated/v1` Endpoint API is available to a limited audience. To request access, [contact support](mailto:support@friendli.ai). To use the previous version, see [`/dedicated/beta` Endpoint API](/openapi/management/overview#endpoint).
           </Note>
 
           - **Settings:** `model`, `compute`, `engine`, `policy` and `logging` are those of `desired_version_id`, the version the endpoint runs or is moving to.
@@ -4338,6 +4362,12 @@ paths:
                   error:
                     $ref: '#/components/schemas/ErrorObject'
               examples:
+                insufficient_permissions:
+                  summary: insufficient_permissions
+                  value:
+                    error:
+                      code: insufficient_permissions
+                      message: You can't make this request with your current permissions. Check your API key or your role in the team.
                 permission_denied:
                   summary: permission_denied
                   value:
@@ -4678,7 +4708,7 @@ paths:
           <Note>
           **Limited Preview**
 
-          The `/dedicated/v1` Endpoint API is available to a limited audience. To request access, [contact support](mailto:support@friendli.ai). To use the previous version, see [`/dedicated/beta` Endpoint API](/openapi/dedicated/overview#endpoint).
+          The `/dedicated/v1` Endpoint API is available to a limited audience. To request access, [contact support](mailto:support@friendli.ai). To use the previous version, see [`/dedicated/beta` Endpoint API](/openapi/management/overview#endpoint).
           </Note>
 
           - **Version:** Creates a new version, even if no setting changes. The response returns its ID as `desired_version_id`.
@@ -4749,6 +4779,12 @@ paths:
                   error:
                     $ref: '#/components/schemas/ErrorObject'
               examples:
+                insufficient_permissions:
+                  summary: insufficient_permissions
+                  value:
+                    error:
+                      code: insufficient_permissions
+                      message: You can't make this request with your current permissions. Check your API key or your role in the team.
                 permission_denied:
                   summary: permission_denied
                   value:
@@ -4839,7 +4875,7 @@ paths:
           <Note>
           **Limited Preview**
 
-          The `/dedicated/v1` Endpoint API is available to a limited audience. To request access, [contact support](mailto:support@friendli.ai). To use the previous version, see [`/dedicated/beta` Endpoint API](/openapi/dedicated/overview#endpoint).
+          The `/dedicated/v1` Endpoint API is available to a limited audience. To request access, [contact support](mailto:support@friendli.ai). To use the previous version, see [`/dedicated/beta` Endpoint API](/openapi/management/overview#endpoint).
           </Note>
 
           - **When to call:**
@@ -4924,6 +4960,12 @@ paths:
                   error:
                     $ref: '#/components/schemas/ErrorObject'
               examples:
+                insufficient_permissions:
+                  summary: insufficient_permissions
+                  value:
+                    error:
+                      code: insufficient_permissions
+                      message: You can't make this request with your current permissions. Check your API key or your role in the team.
                 permission_denied:
                   summary: permission_denied
                   value:
@@ -4973,7 +5015,7 @@ paths:
           <Note>
           **Limited Preview**
 
-          The `/dedicated/v1` Endpoint API is available to a limited audience. To request access, [contact support](mailto:support@friendli.ai). To use the previous version, see [`/dedicated/beta` Endpoint API](/openapi/dedicated/overview#endpoint).
+          The `/dedicated/v1` Endpoint API is available to a limited audience. To request access, [contact support](mailto:support@friendli.ai). To use the previous version, see [`/dedicated/beta` Endpoint API](/openapi/management/overview#endpoint).
           </Note>
 
           - **Use:** Fast health probes, such as uptime monitors and load balancers. Returns only whether the endpoint can serve requests: `200` `OK` or `503` `UNAVAILABLE`.
@@ -5117,6 +5159,12 @@ paths:
                   error:
                     $ref: '#/components/schemas/ErrorObject'
               examples:
+                insufficient_permissions:
+                  summary: insufficient_permissions
+                  value:
+                    error:
+                      code: insufficient_permissions
+                      message: You can't make this request with your current permissions. Check your API key or your role in the team.
                 permission_denied:
                   summary: permission_denied
                   value:
@@ -5166,7 +5214,7 @@ paths:
           <Note>
           **Limited Preview**
 
-          The `/dedicated/v1` Endpoint API is available to a limited audience. To request access, [contact support](mailto:support@friendli.ai). To use the previous version, see [`/dedicated/beta` Endpoint API](/openapi/dedicated/overview#endpoint).
+          The `/dedicated/v1` Endpoint API is available to a limited audience. To request access, [contact support](mailto:support@friendli.ai). To use the previous version, see [`/dedicated/beta` Endpoint API](/openapi/management/overview#endpoint).
           </Note>
 
           - **Includes:** Every replica the endpoint has at request time, including initializing and terminating ones.
@@ -5265,6 +5313,12 @@ paths:
                   error:
                     $ref: '#/components/schemas/ErrorObject'
               examples:
+                insufficient_permissions:
+                  summary: insufficient_permissions
+                  value:
+                    error:
+                      code: insufficient_permissions
+                      message: You can't make this request with your current permissions. Check your API key or your role in the team.
                 permission_denied:
                   summary: permission_denied
                   value:
@@ -5521,7 +5575,7 @@ paths:
           <Note>
           **Limited Preview**
 
-          The `/dedicated/v1` Endpoint API is available to a limited audience. To request access, [contact support](mailto:support@friendli.ai). To use the previous version, see [`/dedicated/beta` Endpoint API](/openapi/dedicated/overview#endpoint).
+          The `/dedicated/v1` Endpoint API is available to a limited audience. To request access, [contact support](mailto:support@friendli.ai). To use the previous version, see [`/dedicated/beta` Endpoint API](/openapi/management/overview#endpoint).
           </Note>
 
           - **Version:** Creates a new version, even if no setting changes. The response returns its ID as `desired_version_id`.
@@ -5612,6 +5666,12 @@ paths:
                   error:
                     $ref: '#/components/schemas/ErrorObject'
               examples:
+                insufficient_permissions:
+                  summary: insufficient_permissions
+                  value:
+                    error:
+                      code: insufficient_permissions
+                      message: You can't make this request with your current permissions. Check your API key or your role in the team.
                 permission_denied:
                   summary: permission_denied
                   value:
@@ -5684,7 +5744,7 @@ paths:
           <Note>
           **Limited Preview**
 
-          The `/dedicated/v1` Endpoint API is available to a limited audience. To request access, [contact support](mailto:support@friendli.ai). To use the previous version, see [`/dedicated/beta` Endpoint API](/openapi/dedicated/overview#endpoint).
+          The `/dedicated/v1` Endpoint API is available to a limited audience. To request access, [contact support](mailto:support@friendli.ai). To use the previous version, see [`/dedicated/beta` Endpoint API](/openapi/management/overview#endpoint).
           </Note>
 
           - **Version:** Creates no version.
@@ -5836,6 +5896,12 @@ paths:
                   error:
                     $ref: '#/components/schemas/ErrorObject'
               examples:
+                insufficient_permissions:
+                  summary: insufficient_permissions
+                  value:
+                    error:
+                      code: insufficient_permissions
+                      message: You can't make this request with your current permissions. Check your API key or your role in the team.
                 permission_denied:
                   summary: permission_denied
                   value:
@@ -5885,7 +5951,7 @@ paths:
           <Note>
           **Limited Preview**
 
-          The `/dedicated/v1` Endpoint API is available to a limited audience. To request access, [contact support](mailto:support@friendli.ai). To use the previous version, see [`/dedicated/beta` Endpoint API](/openapi/dedicated/overview#endpoint).
+          The `/dedicated/v1` Endpoint API is available to a limited audience. To request access, [contact support](mailto:support@friendli.ai). To use the previous version, see [`/dedicated/beta` Endpoint API](/openapi/management/overview#endpoint).
           </Note>
 
           - **Order:** Newest first, by `created_at`.
@@ -6049,6 +6115,12 @@ paths:
                   error:
                     $ref: '#/components/schemas/ErrorObject'
               examples:
+                insufficient_permissions:
+                  summary: insufficient_permissions
+                  value:
+                    error:
+                      code: insufficient_permissions
+                      message: You can't make this request with your current permissions. Check your API key or your role in the team.
                 permission_denied:
                   summary: permission_denied
                   value:
@@ -6098,7 +6170,7 @@ paths:
           <Note>
           **Limited Preview**
 
-          The `/dedicated/v1` Endpoint API is available to a limited audience. To request access, [contact support](mailto:support@friendli.ai). To use the previous version, see [`/dedicated/beta` Endpoint API](/openapi/dedicated/overview#endpoint).
+          The `/dedicated/v1` Endpoint API is available to a limited audience. To request access, [contact support](mailto:support@friendli.ai). To use the previous version, see [`/dedicated/beta` Endpoint API](/openapi/management/overview#endpoint).
           </Note>
 
           To request successfully, it is mandatory to enter a **personal API key** (e.g. flp_XXX) value in the **Bearer Token** field.
@@ -6177,6 +6249,12 @@ paths:
                   error:
                     $ref: '#/components/schemas/ErrorObject'
               examples:
+                insufficient_permissions:
+                  summary: insufficient_permissions
+                  value:
+                    error:
+                      code: insufficient_permissions
+                      message: You can't make this request with your current permissions. Check your API key or your role in the team.
                 permission_denied:
                   summary: permission_denied
                   value:
@@ -6267,7 +6345,7 @@ paths:
           <Note>
           **Limited Preview**
 
-          The `/dedicated/v1` Endpoint API is available to a limited audience. To request access, [contact support](mailto:support@friendli.ai). To use the previous version, see [`/dedicated/beta` Endpoint API](/openapi/dedicated/overview#endpoint).
+          The `/dedicated/v1` Endpoint API is available to a limited audience. To request access, [contact support](mailto:support@friendli.ai). To use the previous version, see [`/dedicated/beta` Endpoint API](/openapi/management/overview#endpoint).
           </Note>
 
           - **Version:** Creates no version. The endpoint's `desired_version_id` becomes this version, such as an earlier one to roll back.
@@ -6345,6 +6423,12 @@ paths:
                   error:
                     $ref: '#/components/schemas/ErrorObject'
               examples:
+                insufficient_permissions:
+                  summary: insufficient_permissions
+                  value:
+                    error:
+                      code: insufficient_permissions
+                      message: You can't make this request with your current permissions. Check your API key or your role in the team.
                 permission_denied:
                   summary: permission_denied
                   value:
@@ -6435,7 +6519,7 @@ paths:
           <Note>
           **Limited Preview**
 
-          The `/dedicated/v1` Endpoint API is available to a limited audience. To request access, [contact support](mailto:support@friendli.ai). To use the previous version, see [`/dedicated/beta` Endpoint API](/openapi/dedicated/overview#endpoint).
+          The `/dedicated/v1` Endpoint API is available to a limited audience. To request access, [contact support](mailto:support@friendli.ai). To use the previous version, see [`/dedicated/beta` Endpoint API](/openapi/management/overview#endpoint).
           </Note>
 
           - **Version:** Creates no version.
@@ -6514,6 +6598,12 @@ paths:
                   error:
                     $ref: '#/components/schemas/ErrorObject'
               examples:
+                insufficient_permissions:
+                  summary: insufficient_permissions
+                  value:
+                    error:
+                      code: insufficient_permissions
+                      message: You can't make this request with your current permissions. Check your API key or your role in the team.
                 permission_denied:
                   summary: permission_denied
                   value:
@@ -6622,7 +6712,7 @@ paths:
           <Note>
           **Limited Preview**
 
-          The `/dedicated/v1` Endpoint API is available to a limited audience. To request access, [contact support](mailto:support@friendli.ai). To use the previous version, see [`/dedicated/beta` Endpoint API](/openapi/dedicated/overview#endpoint).
+          The `/dedicated/v1` Endpoint API is available to a limited audience. To request access, [contact support](mailto:support@friendli.ai). To use the previous version, see [`/dedicated/beta` Endpoint API](/openapi/management/overview#endpoint).
           </Note>
 
           - **Version:** Creates no version.
@@ -6702,6 +6792,12 @@ paths:
                   error:
                     $ref: '#/components/schemas/ErrorObject'
               examples:
+                insufficient_permissions:
+                  summary: insufficient_permissions
+                  value:
+                    error:
+                      code: insufficient_permissions
+                      message: You can't make this request with your current permissions. Check your API key or your role in the team.
                 permission_denied:
                   summary: permission_denied
                   value:
@@ -6774,7 +6870,7 @@ paths:
           <Note>
           **Limited Preview**
 
-          The `/dedicated/v1` Endpoint API is available to a limited audience. To request access, [contact support](mailto:support@friendli.ai). To use the previous version, see [`/dedicated/beta` Endpoint API](/openapi/dedicated/overview#endpoint).
+          The `/dedicated/v1` Endpoint API is available to a limited audience. To request access, [contact support](mailto:support@friendli.ai). To use the previous version, see [`/dedicated/beta` Endpoint API](/openapi/management/overview#endpoint).
           </Note>
 
           - **Version:** Creates no version.
@@ -6852,6 +6948,12 @@ paths:
                   error:
                     $ref: '#/components/schemas/ErrorObject'
               examples:
+                insufficient_permissions:
+                  summary: insufficient_permissions
+                  value:
+                    error:
+                      code: insufficient_permissions
+                      message: You can't make this request with your current permissions. Check your API key or your role in the team.
                 permission_denied:
                   summary: permission_denied
                   value:
@@ -6960,7 +7062,7 @@ paths:
           <Note>
           **Limited Preview**
 
-          The `/dedicated/v1` Endpoint API is available to a limited audience. To request access, [contact support](mailto:support@friendli.ai). To use the previous version, see [`/dedicated/beta` Endpoint API](/openapi/dedicated/overview#endpoint).
+          The `/dedicated/v1` Endpoint API is available to a limited audience. To request access, [contact support](mailto:support@friendli.ai). To use the previous version, see [`/dedicated/beta` Endpoint API](/openapi/management/overview#endpoint).
           </Note>
 
           - **Version:** Creates no version.
@@ -7065,12 +7167,131 @@ paths:
                         line_item: '{endpoint_id}, {gpu_type}, gpu time cost'
                 has_more: true
                 next_page: null
-        '429':
-          description: Rate limit exceeded
+        '401':
+          description: Unauthorized
+          content:
+            application/json:
+              schema:
+                type: object
+                required:
+                  - error
+                properties:
+                  error:
+                    $ref: '#/components/schemas/ErrorObject'
+              examples:
+                invalid_credentials:
+                  summary: invalid_credentials
+                  value:
+                    error:
+                      code: invalid_credentials
+                      message: This API key isn't valid. Check the key, or use a different one.
+                expired_credentials:
+                  summary: expired_credentials
+                  value:
+                    error:
+                      code: expired_credentials
+                      message: This API key has expired. Use a new API key.
         '403':
           description: Forbidden
+          content:
+            application/json:
+              schema:
+                type: object
+                required:
+                  - error
+                properties:
+                  error:
+                    $ref: '#/components/schemas/ErrorObject'
+              examples:
+                insufficient_permissions:
+                  summary: insufficient_permissions
+                  value:
+                    error:
+                      code: insufficient_permissions
+                      message: You can't make this request with your current permissions. Check your API key or your role in the team.
+                user_suspended:
+                  summary: user_suspended
+                  value:
+                    error:
+                      code: user_suspended
+                      message: Your account is suspended. Contact support@friendli.ai to restore access.
+                team_suspended:
+                  summary: team_suspended
+                  value:
+                    error:
+                      code: team_suspended
+                      message: Your team is suspended. Contact support@friendli.ai to restore access.
+                team_unpaid_balance:
+                  summary: team_unpaid_balance
+                  value:
+                    error:
+                      code: team_unpaid_balance
+                      message: Your team has an unpaid balance. Pay the balance to restore access.
+                team_insufficient_credits:
+                  summary: team_insufficient_credits
+                  value:
+                    error:
+                      code: team_insufficient_credits
+                      message: Your team doesn't have enough credits for this request. Purchase credits to continue.
+        '404':
+          description: Not Found
+          content:
+            application/json:
+              schema:
+                type: object
+                required:
+                  - error
+                properties:
+                  error:
+                    $ref: '#/components/schemas/ErrorObject'
+              examples:
+                not_found:
+                  summary: not_found
+                  value:
+                    error:
+                      code: not_found
+                      message: This resource isn't available. Check the ID and try again.
         '422':
           description: Unprocessable Entity
+          content:
+            application/json:
+              schema:
+                type: object
+                required:
+                  - error
+                properties:
+                  error:
+                    $ref: '#/components/schemas/ErrorObject'
+              examples:
+                invalid_request:
+                  summary: invalid_request
+                  value:
+                    error:
+                      code: invalid_request
+                      message: This request isn't valid. Fix it and try again.
+        '429':
+          description: Too Many Requests
+          content:
+            application/json:
+              schema:
+                type: object
+                required:
+                  - error
+                properties:
+                  error:
+                    $ref: '#/components/schemas/ErrorObject'
+              examples:
+                rate_limit_exceeded:
+                  summary: rate_limit_exceeded
+                  value:
+                    error:
+                      code: rate_limit_exceeded
+                      message: You've sent too many requests in a short time. Wait a moment and try again.
+          headers:
+            Retry-After:
+              description: Seconds until the limit resets.
+              schema:
+                type: integer
       x-speakeasy-name-override: getCost
       x-mint:
         metadata:
@@ -7205,22 +7426,22 @@ paths:
           in: query
           required: false
           schema:
-            description: Return only usage for the specified GPU types. When this filter is given, `gpu_usage` and `reserved_gpu_usage` will be provided if present; request, token, and audio usage fields are omitted. Combining `gpu_types` with `product_types=model_apis` is rejected with HTTP 400.
+            description: Return only usage for the specified GPU types. When this filter is given, `gpu_usage` and `reserved_gpu_usage` will be provided if present; request, token, and audio usage fields are omitted. Combining `gpu_types` with `product_types=model_apis` is rejected with HTTP 422.
             title: Gpu Types
             type: array
             items:
               type: string
-          description: Return only usage for the specified GPU types. When this filter is given, `gpu_usage` and `reserved_gpu_usage` will be provided if present; request, token, and audio usage fields are omitted. Combining `gpu_types` with `product_types=model_apis` is rejected with HTTP 400.
+          description: Return only usage for the specified GPU types. When this filter is given, `gpu_usage` and `reserved_gpu_usage` will be provided if present; request, token, and audio usage fields are omitted. Combining `gpu_types` with `product_types=model_apis` is rejected with HTTP 422.
         - name: capacity_types
           in: query
           required: false
           schema:
-            description: Return only usage for the specified capacity types. Supported fields include `reservation` only. When this filter is given, only `reserved_gpu_usage` will be provided; `gpu_usage`, request, token, and audio usage fields are omitted. Combining `capacity_types` with `product_types=model_apis` is rejected with HTTP 400.
+            description: Return only usage for the specified capacity types. Supported fields include `reservation` only. When this filter is given, only `reserved_gpu_usage` will be provided; `gpu_usage`, request, token, and audio usage fields are omitted. Combining `capacity_types` with `product_types=model_apis` is rejected with HTTP 422.
             title: Capacity Types
             type: array
             items:
               $ref: '#/components/schemas/CapacityType'
-          description: Return only usage for the specified capacity types. Supported fields include `reservation` only. When this filter is given, only `reserved_gpu_usage` will be provided; `gpu_usage`, request, token, and audio usage fields are omitted. Combining `capacity_types` with `product_types=model_apis` is rejected with HTTP 400.
+          description: Return only usage for the specified capacity types. Supported fields include `reservation` only. When this filter is given, only `reserved_gpu_usage` will be provided; `gpu_usage`, request, token, and audio usage fields are omitted. Combining `capacity_types` with `product_types=model_apis` is rejected with HTTP 422.
         - name: X-Friendli-Team
           in: header
           required: false
@@ -7264,14 +7485,131 @@ paths:
                           b200: 400
                         processed_audio_length_ms: 0
                 next_page: null
-        '400':
-          description: Invalid request parameters
-        '429':
-          description: Rate limit exceeded
+        '401':
+          description: Unauthorized
+          content:
+            application/json:
+              schema:
+                type: object
+                required:
+                  - error
+                properties:
+                  error:
+                    $ref: '#/components/schemas/ErrorObject'
+              examples:
+                invalid_credentials:
+                  summary: invalid_credentials
+                  value:
+                    error:
+                      code: invalid_credentials
+                      message: This API key isn't valid. Check the key, or use a different one.
+                expired_credentials:
+                  summary: expired_credentials
+                  value:
+                    error:
+                      code: expired_credentials
+                      message: This API key has expired. Use a new API key.
         '403':
           description: Forbidden
+          content:
+            application/json:
+              schema:
+                type: object
+                required:
+                  - error
+                properties:
+                  error:
+                    $ref: '#/components/schemas/ErrorObject'
+              examples:
+                insufficient_permissions:
+                  summary: insufficient_permissions
+                  value:
+                    error:
+                      code: insufficient_permissions
+                      message: You can't make this request with your current permissions. Check your API key or your role in the team.
+                user_suspended:
+                  summary: user_suspended
+                  value:
+                    error:
+                      code: user_suspended
+                      message: Your account is suspended. Contact support@friendli.ai to restore access.
+                team_suspended:
+                  summary: team_suspended
+                  value:
+                    error:
+                      code: team_suspended
+                      message: Your team is suspended. Contact support@friendli.ai to restore access.
+                team_unpaid_balance:
+                  summary: team_unpaid_balance
+                  value:
+                    error:
+                      code: team_unpaid_balance
+                      message: Your team has an unpaid balance. Pay the balance to restore access.
+                team_insufficient_credits:
+                  summary: team_insufficient_credits
+                  value:
+                    error:
+                      code: team_insufficient_credits
+                      message: Your team doesn't have enough credits for this request. Purchase credits to continue.
+        '404':
+          description: Not Found
+          content:
+            application/json:
+              schema:
+                type: object
+                required:
+                  - error
+                properties:
+                  error:
+                    $ref: '#/components/schemas/ErrorObject'
+              examples:
+                not_found:
+                  summary: not_found
+                  value:
+                    error:
+                      code: not_found
+                      message: This resource isn't available. Check the ID and try again.
         '422':
           description: Unprocessable Entity
+          content:
+            application/json:
+              schema:
+                type: object
+                required:
+                  - error
+                properties:
+                  error:
+                    $ref: '#/components/schemas/ErrorObject'
+              examples:
+                invalid_request:
+                  summary: invalid_request
+                  value:
+                    error:
+                      code: invalid_request
+                      message: This request isn't valid. Fix it and try again.
+        '429':
+          description: Too Many Requests
+          content:
+            application/json:
+              schema:
+                type: object
+                required:
+                  - error
+                properties:
+                  error:
+                    $ref: '#/components/schemas/ErrorObject'
+              examples:
+                rate_limit_exceeded:
+                  summary: rate_limit_exceeded
+                  value:
+                    error:
+                      code: rate_limit_exceeded
+                      message: You've sent too many requests in a short time. Wait a moment and try again.
+          headers:
+            Retry-After:
+              description: Seconds until the limit resets.
+              schema:
+                type: integer
       x-speakeasy-name-override: getUsage
       x-mint:
         metadata:
@@ -15226,12 +15564,13 @@ components:
                 - REQUEST_COUNT
               description: Queues requests once active requests reach `threshold`.
             threshold:
-              type: integer
+              type: number
+              minimum: 1.0
               title: Threshold
-              description: Value of the `type` metric at which requests start queueing. For `REQUEST_COUNT`, a number of active requests.
+              description: Value of the `type` metric at which requests start queueing. For `REQUEST_COUNT`, the number of active requests per replica.
             timeout_seconds:
               type: number
-              exclusiveMinimum: 0.0
+              minimum: 1.0
               title: Timeout (Seconds)
               description: How long a request can wait in the queue. A request that waits longer gets `429`. Omit for no limit.
           type: object
@@ -15259,9 +15598,9 @@ components:
                 - REQUEST_COUNT
               description: Queues requests once active requests reach `threshold`.
             threshold:
-              type: integer
+              type: number
               title: Threshold
-              description: Value of the `type` metric at which requests start queueing. For `REQUEST_COUNT`, a number of active requests.
+              description: Value of the `type` metric at which requests start queueing. For `REQUEST_COUNT`, the number of active requests per replica.
             timeout_seconds:
               anyOf:
                 - type: number
@@ -18773,7 +19112,7 @@ components:
     ErrorCodes:
       title: ErrorCodes
       type: object
-      description: "Some [API errors](/openapi/dedicated/errors) include a code attribute to help you resolve them. \n\n| Code | Status | Message |\n| --- | --- | --- |\n| `invalid_credentials` | `401` | This API key isn't valid. Check the key, or use a different one. |\n| `expired_credentials` | `401` | This API key has expired. Use a new API key. |\n| `permission_denied` | `403` | You can't access this resource. Check the ID and your API key. |\n| `user_suspended` | `403` | Your account is suspended. Contact support@friendli.ai to restore access. |\n| `team_suspended` | `403` | Your team is suspended. Contact support@friendli.ai to restore access. |\n| `team_unpaid_balance` | `403` | Your team has an unpaid balance. Pay the balance to restore access. |\n| `team_insufficient_credits` | `403` | Your team doesn't have enough credits for this request. Purchase credits to continue. |\n| `team_gpu_limit_exceeded` | `403` | This request exceeds your team's GPU limit. Contact support@friendli.ai to raise the limit. |\n| `not_found` | `404` | This resource isn't available. Check the ID and try again. |\n| `endpoint_invalid_status` | `409` | The endpoint's current status doesn't allow this request. Check its status and try again. |\n| `endpoint_version_conflict` | `409` | The endpoint's version doesn't match base_version_id. Get the endpoint and try again. |\n| `invalid_request` | `422` | This request isn't valid. Fix it and try again. |\n| `rate_limit_exceeded` | `429` | You've sent too many requests in a short time. Wait a moment and try again. |"
+      description: "Some [API errors](/openapi/errors) include a code attribute to help you resolve them. \n\n| Code | Status | Message |\n| --- | --- | --- |\n| `invalid_credentials` | `401` | This API key isn't valid. Check the key, or use a different one. |\n| `expired_credentials` | `401` | This API key has expired. Use a new API key. |\n| `permission_denied` | `403` | You can't access this resource. Check the ID and your API key. |\n| `insufficient_permissions` | `403` | You can't make this request with your current permissions. Check your API key or your role in the team. |\n| `user_suspended` | `403` | Your account is suspended. Contact support@friendli.ai to restore access. |\n| `team_suspended` | `403` | Your team is suspended. Contact support@friendli.ai to restore access. |\n| `team_unpaid_balance` | `403` | Your team has an unpaid balance. Pay the balance to restore access. |\n| `team_insufficient_credits` | `403` | Your team doesn't have enough credits for this request. Purchase credits to continue. |\n| `team_gpu_limit_exceeded` | `403` | This request exceeds your team's GPU limit. Contact support@friendli.ai to raise the limit. |\n| `not_found` | `404` | This resource isn't available. Check the ID and try again. |\n| `endpoint_invalid_status` | `409` | The endpoint's current status doesn't allow this request. Check its status and try again. |\n| `endpoint_version_conflict` | `409` | The endpoint's version doesn't match base_version_id. Get the endpoint and try again. |\n| `invalid_request` | `422` | This request isn't valid. Fix it and try again. |\n| `rate_limit_exceeded` | `429` | You've sent too many requests in a short time. Wait a moment and try again. |"
     ErrorObject:
       title: ErrorObject
       type: object
@@ -18783,7 +19122,7 @@ components:
       properties:
         code:
           type: string
-          description: See [Error codes](/openapi/dedicated/error-codes) for every value.
+          description: See [Error codes](/openapi/error-codes) for every value.
         message:
           type: string
           description: 'A human-readable message providing more details about the error. '
