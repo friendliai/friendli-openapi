@@ -3294,6 +3294,24 @@ paths:
                     error:
                       code: not_found
                       message: This resource isn't available. Check the ID and try again.
+        '422':
+          description: Unprocessable Entity
+          content:
+            application/json:
+              schema:
+                type: object
+                required:
+                  - error
+                properties:
+                  error:
+                    $ref: '#/components/schemas/ErrorObject'
+              examples:
+                invalid_request:
+                  summary: invalid_request
+                  value:
+                    error:
+                      code: invalid_request
+                      message: This request isn't valid. Fix it and try again.
       x-speakeasy-name-override: listComputes
       x-codeSamples:
         - lang: bash
@@ -3542,6 +3560,24 @@ paths:
                     error:
                       code: not_found
                       message: This resource isn't available. Check the ID and try again.
+        '422':
+          description: Unprocessable Entity
+          content:
+            application/json:
+              schema:
+                type: object
+                required:
+                  - error
+                properties:
+                  error:
+                    $ref: '#/components/schemas/ErrorObject'
+              examples:
+                invalid_request:
+                  summary: invalid_request
+                  value:
+                    error:
+                      code: invalid_request
+                      message: This request isn't valid. Fix it and try again.
         '429':
           description: Too Many Requests
           content:
@@ -4066,6 +4102,24 @@ paths:
                     error:
                       code: not_found
                       message: This resource isn't available. Check the ID and try again.
+        '422':
+          description: Unprocessable Entity
+          content:
+            application/json:
+              schema:
+                type: object
+                required:
+                  - error
+                properties:
+                  error:
+                    $ref: '#/components/schemas/ErrorObject'
+              examples:
+                invalid_request:
+                  summary: invalid_request
+                  value:
+                    error:
+                      code: invalid_request
+                      message: This request isn't valid. Fix it and try again.
       x-speakeasy-name-override: list
       x-mint:
         metadata:
@@ -4440,6 +4494,24 @@ paths:
                     error:
                       code: endpoint_version_conflict
                       message: The endpoint's version doesn't match base_version_id. Get the endpoint and try again.
+        '422':
+          description: Unprocessable Entity
+          content:
+            application/json:
+              schema:
+                type: object
+                required:
+                  - error
+                properties:
+                  error:
+                    $ref: '#/components/schemas/ErrorObject'
+              examples:
+                invalid_request:
+                  summary: invalid_request
+                  value:
+                    error:
+                      code: invalid_request
+                      message: This request isn't valid. Fix it and try again.
         '429':
           description: Too Many Requests
           content:
@@ -4942,12 +5014,6 @@ paths:
                     error:
                       code: invalid_credentials
                       message: This API key isn't valid. Check the key, or use a different one.
-                expired_credentials:
-                  summary: expired_credentials
-                  value:
-                    error:
-                      code: expired_credentials
-                      message: This API key has expired. Use a new API key.
         '403':
           description: Forbidden
           content:
@@ -4960,30 +5026,12 @@ paths:
                   error:
                     $ref: '#/components/schemas/ErrorObject'
               examples:
-                insufficient_permissions:
-                  summary: insufficient_permissions
-                  value:
-                    error:
-                      code: insufficient_permissions
-                      message: You can't make this request with your current permissions. Check your API key or your role in the team.
                 permission_denied:
                   summary: permission_denied
                   value:
                     error:
                       code: permission_denied
                       message: You can't access this resource. Check the ID and your API key.
-                user_suspended:
-                  summary: user_suspended
-                  value:
-                    error:
-                      code: user_suspended
-                      message: Your account is suspended. Contact support@friendli.ai to restore access.
-                team_suspended:
-                  summary: team_suspended
-                  value:
-                    error:
-                      code: team_suspended
-                      message: Your team is suspended. Contact support@friendli.ai to restore access.
         '404':
           description: Not Found
           content:
@@ -5201,6 +5249,24 @@ paths:
                     error:
                       code: not_found
                       message: This resource isn't available. Check the ID and try again.
+        '422':
+          description: Unprocessable Entity
+          content:
+            application/json:
+              schema:
+                type: object
+                required:
+                  - error
+                properties:
+                  error:
+                    $ref: '#/components/schemas/ErrorObject'
+              examples:
+                invalid_request:
+                  summary: invalid_request
+                  value:
+                    error:
+                      code: invalid_request
+                      message: This request isn't valid. Fix it and try again.
       x-speakeasy-name-override: listReplicas
       x-mint:
         metadata:
@@ -5391,6 +5457,24 @@ paths:
                     error:
                       code: endpoint_version_conflict
                       message: The endpoint's version doesn't match base_version_id. Get the endpoint and try again.
+        '422':
+          description: Unprocessable Entity
+          content:
+            application/json:
+              schema:
+                type: object
+                required:
+                  - error
+                properties:
+                  error:
+                    $ref: '#/components/schemas/ErrorObject'
+              examples:
+                invalid_request:
+                  summary: invalid_request
+                  value:
+                    error:
+                      code: invalid_request
+                      message: This request isn't valid. Fix it and try again.
         '429':
           description: Too Many Requests
           content:
@@ -5708,6 +5792,24 @@ paths:
                     error:
                       code: not_found
                       message: This resource isn't available. Check the ID and try again.
+        '422':
+          description: Unprocessable Entity
+          content:
+            application/json:
+              schema:
+                type: object
+                required:
+                  - error
+                properties:
+                  error:
+                    $ref: '#/components/schemas/ErrorObject'
+              examples:
+                invalid_request:
+                  summary: invalid_request
+                  value:
+                    error:
+                      code: invalid_request
+                      message: This request isn't valid. Fix it and try again.
         '429':
           description: Too Many Requests
           content:
@@ -5938,6 +6040,24 @@ paths:
                     error:
                       code: not_found
                       message: This resource isn't available. Check the ID and try again.
+        '422':
+          description: Unprocessable Entity
+          content:
+            application/json:
+              schema:
+                type: object
+                required:
+                  - error
+                properties:
+                  error:
+                    $ref: '#/components/schemas/ErrorObject'
+              examples:
+                invalid_request:
+                  summary: invalid_request
+                  value:
+                    error:
+                      code: invalid_request
+                      message: This request isn't valid. Fix it and try again.
       x-speakeasy-name-override: listVersions
       x-mint:
         metadata:
@@ -7221,18 +7341,6 @@ paths:
                     error:
                       code: team_suspended
                       message: Your team is suspended. Contact support@friendli.ai to restore access.
-                team_unpaid_balance:
-                  summary: team_unpaid_balance
-                  value:
-                    error:
-                      code: team_unpaid_balance
-                      message: Your team has an unpaid balance. Pay the balance to restore access.
-                team_insufficient_credits:
-                  summary: team_insufficient_credits
-                  value:
-                    error:
-                      code: team_insufficient_credits
-                      message: Your team doesn't have enough credits for this request. Purchase credits to continue.
         '404':
           description: Not Found
           content:
@@ -7539,18 +7647,6 @@ paths:
                     error:
                       code: team_suspended
                       message: Your team is suspended. Contact support@friendli.ai to restore access.
-                team_unpaid_balance:
-                  summary: team_unpaid_balance
-                  value:
-                    error:
-                      code: team_unpaid_balance
-                      message: Your team has an unpaid balance. Pay the balance to restore access.
-                team_insufficient_credits:
-                  summary: team_insufficient_credits
-                  value:
-                    error:
-                      code: team_insufficient_credits
-                      message: Your team doesn't have enough credits for this request. Purchase credits to continue.
         '404':
           description: Not Found
           content:
@@ -19139,7 +19235,7 @@ components:
         | `403` Forbidden | You don't have permission to perform the request, or you or your team are restricted. |
         | `404` Not Found | The requested resource isn't available. |
         | `409` Conflict | The request conflicts with the current state of the resource. |
-        | `422` Unprocessable Entity | The request body or query parameters aren't valid. |
+        | `422` Unprocessable Entity | The request body, query parameters or headers aren't valid. |
         | `429` Too Many Requests | Too many requests hit the API too quickly. We recommend an exponential backoff of your requests. |
       required:
         - error
