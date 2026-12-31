@@ -3400,7 +3400,11 @@ paths:
                         repo: my-org/qwen3-8b-sql-lora
                   compute:
                     instance_type_id: TwD5AqnBSVN0
-                    kv_cache_offloading: true
+                    kv_cache_offloading:
+                      cpu_memory:
+                        enabled: true
+                      disk:
+                        enabled: false
                   engine:
                     online_quantization: 8BIT
                     speculative_decoding:
@@ -3630,7 +3634,14 @@ paths:
               },
               "compute": {
                 "instance_type_id": "TwD5AqnBSVN0",
-                "kv_cache_offloading": true
+                "kv_cache_offloading": {
+                  "cpu_memory": {
+                    "enabled": true
+                  },
+                  "disk": {
+                    "enabled": false
+                  }
+                }
               },
               "engine": {
                 "online_quantization": "8BIT",
@@ -3686,7 +3697,14 @@ paths:
                 },
                 "compute": {
                     "instance_type_id": "TwD5AqnBSVN0",
-                    "kv_cache_offloading": True
+                    "kv_cache_offloading": {
+                        "cpu_memory": {
+                            "enabled": True
+                        },
+                        "disk": {
+                            "enabled": False
+                        }
+                    }
                 },
                 "engine": {
                     "online_quantization": "8BIT",
@@ -3752,7 +3770,14 @@ paths:
               },
               "compute": {
                 "instance_type_id": "TwD5AqnBSVN0",
-                "kv_cache_offloading": true
+                "kv_cache_offloading": {
+                  "cpu_memory": {
+                    "enabled": true
+                  },
+                  "disk": {
+                    "enabled": false
+                  }
+                }
               },
               "engine": {
                 "online_quantization": "8BIT",
@@ -3789,7 +3814,7 @@ paths:
               .catch((err) => console.error(err));
         - lang: go
           label: Hugging Face model with autoscaling
-          source: "package main\n\nimport (\n\t\"fmt\"\n\t\"io\"\n\t\"net/http\"\n\t\"os\"\n\t\"strings\"\n)\n\nfunc main() {\n\turl := \"https://api.friendli.ai/dedicated/v1/endpoints\"\n\n\tpayload := strings.NewReader(`{\n  \"project_id\": \"project-id\",\n  \"name\": \"my-endpoint\",\n  \"comment\": \"Initial version\",\n  \"model\": {\n    \"base\": {\n      \"type\": \"HUGGING_FACE\",\n      \"repo\": \"Qwen/Qwen3-8B\",\n      \"revision\": \"main\"\n    },\n    \"adapters\": [\n      {\n        \"type\": \"HUGGING_FACE\",\n        \"route\": \"sql\",\n        \"repo\": \"my-org/qwen3-8b-sql-lora\"\n      }\n    ]\n  },\n  \"compute\": {\n    \"instance_type_id\": \"TwD5AqnBSVN0\",\n    \"kv_cache_offloading\": true\n  },\n  \"engine\": {\n    \"online_quantization\": \"8BIT\",\n    \"speculative_decoding\": {\n      \"type\": \"NGRAM\",\n      \"max_ngram_tokens\": 3\n    },\n    \"max_batch_sequences\": 256,\n    \"reasoning_parser\": true,\n    \"tokenizer\": {\n      \"skip_special_tokens\": true,\n      \"add_special_tokens\": false\n    }\n  },\n  \"policy\": {\n    \"scaling\": {\n      \"type\": \"AUTO\",\n      \"min_replicas\": 0,\n      \"max_replicas\": 2,\n      \"cooldown_period_seconds\": 300\n    },\n    \"request_queueing\": {\n      \"type\": \"REQUEST_COUNT\",\n      \"threshold\": 64,\n      \"timeout_seconds\": 30\n    }\n  }\n}`)\n\n\treq, _ := http.NewRequest(\"POST\", url, payload)\n\n\treq.Header.Add(\"Authorization\", \"Bearer \"+os.Getenv(\"FRIENDLIAI_API_KEY\"))\n\treq.Header.Add(\"Content-Type\", \"application/json\")\n\n\tres, _ := http.DefaultClient.Do(req)\n\n\tdefer res.Body.Close()\n\tbody, _ := io.ReadAll(res.Body)\n\n\tfmt.Println(string(body))\n}"
+          source: "package main\n\nimport (\n\t\"fmt\"\n\t\"io\"\n\t\"net/http\"\n\t\"os\"\n\t\"strings\"\n)\n\nfunc main() {\n\turl := \"https://api.friendli.ai/dedicated/v1/endpoints\"\n\n\tpayload := strings.NewReader(`{\n  \"project_id\": \"project-id\",\n  \"name\": \"my-endpoint\",\n  \"comment\": \"Initial version\",\n  \"model\": {\n    \"base\": {\n      \"type\": \"HUGGING_FACE\",\n      \"repo\": \"Qwen/Qwen3-8B\",\n      \"revision\": \"main\"\n    },\n    \"adapters\": [\n      {\n        \"type\": \"HUGGING_FACE\",\n        \"route\": \"sql\",\n        \"repo\": \"my-org/qwen3-8b-sql-lora\"\n      }\n    ]\n  },\n  \"compute\": {\n    \"instance_type_id\": \"TwD5AqnBSVN0\",\n    \"kv_cache_offloading\": {\n      \"cpu_memory\": {\n        \"enabled\": true\n      },\n      \"disk\": {\n        \"enabled\": false\n      }\n    }\n  },\n  \"engine\": {\n    \"online_quantization\": \"8BIT\",\n    \"speculative_decoding\": {\n      \"type\": \"NGRAM\",\n      \"max_ngram_tokens\": 3\n    },\n    \"max_batch_sequences\": 256,\n    \"reasoning_parser\": true,\n    \"tokenizer\": {\n      \"skip_special_tokens\": true,\n      \"add_special_tokens\": false\n    }\n  },\n  \"policy\": {\n    \"scaling\": {\n      \"type\": \"AUTO\",\n      \"min_replicas\": 0,\n      \"max_replicas\": 2,\n      \"cooldown_period_seconds\": 300\n    },\n    \"request_queueing\": {\n      \"type\": \"REQUEST_COUNT\",\n      \"threshold\": 64,\n      \"timeout_seconds\": 30\n    }\n  }\n}`)\n\n\treq, _ := http.NewRequest(\"POST\", url, payload)\n\n\treq.Header.Add(\"Authorization\", \"Bearer \"+os.Getenv(\"FRIENDLIAI_API_KEY\"))\n\treq.Header.Add(\"Content-Type\", \"application/json\")\n\n\tres, _ := http.DefaultClient.Do(req)\n\n\tdefer res.Body.Close()\n\tbody, _ := io.ReadAll(res.Body)\n\n\tfmt.Println(string(body))\n}"
         - lang: bash
           label: Uploaded model with static scaling
           source: |-
@@ -4194,6 +4219,11 @@ paths:
                     compute:
                       instance_type_id: TwD5AqnBSVN0
                       kv_cache_offloading: true
+                      kv_cache_offloading_details:
+                        cpu_memory:
+                          enabled: true
+                        disk:
+                          enabled: false
                     engine:
                       online_quantization: 8BIT
                       speculative_decoding:
@@ -4354,6 +4384,15 @@ paths:
                     online_quantization: 'OFF'
                     speculative_decoding:
                       type: 'OFF'
+              Turn on KV cache offloading to disk:
+                value:
+                  comment: Turn on KV cache offloading to disk
+                  compute:
+                    kv_cache_offloading:
+                      cpu_memory:
+                        enabled: true
+                      disk:
+                        enabled: true
               Change some engine settings:
                 value:
                   comment: Draft 5 n-gram tokens, keep special tokens in output
@@ -4627,6 +4666,87 @@ paths:
         - lang: go
           label: Turn features off
           source: "package main\n\nimport (\n\t\"fmt\"\n\t\"io\"\n\t\"net/http\"\n\t\"os\"\n\t\"strings\"\n)\n\nfunc main() {\n\turl := \"https://api.friendli.ai/dedicated/v1/endpoints/{endpoint_id}\"\n\n\tpayload := strings.NewReader(`{\n  \"comment\": \"Turn off optional features, remove adapters and the chat template\",\n  \"model\": {\n    \"adapters\": [],\n    \"custom_chat_template\": \"\"\n  },\n  \"compute\": {\n    \"kv_cache_offloading\": false\n  },\n  \"engine\": {\n    \"online_quantization\": \"OFF\",\n    \"speculative_decoding\": {\n      \"type\": \"OFF\"\n    }\n  }\n}`)\n\n\treq, _ := http.NewRequest(\"PATCH\", url, payload)\n\n\treq.Header.Add(\"Authorization\", \"Bearer \"+os.Getenv(\"FRIENDLIAI_API_KEY\"))\n\treq.Header.Add(\"Content-Type\", \"application/json\")\n\n\tres, _ := http.DefaultClient.Do(req)\n\n\tdefer res.Body.Close()\n\tbody, _ := io.ReadAll(res.Body)\n\n\tfmt.Println(string(body))\n}"
+        - lang: bash
+          label: Turn on KV cache offloading to disk
+          source: |-
+            curl --request PATCH \
+              --url https://api.friendli.ai/dedicated/v1/endpoints/{endpoint_id} \
+              --header "Authorization: Bearer $FRIENDLIAI_API_KEY" \
+              --header 'Content-Type: application/json' \
+              --data '{
+              "comment": "Turn on KV cache offloading to disk",
+              "compute": {
+                "kv_cache_offloading": {
+                  "cpu_memory": {
+                    "enabled": true
+                  },
+                  "disk": {
+                    "enabled": true
+                  }
+                }
+              }
+            }'
+        - lang: python
+          label: Turn on KV cache offloading to disk
+          source: |-
+            import os
+
+            import requests
+
+            url = "https://api.friendli.ai/dedicated/v1/endpoints/{endpoint_id}"
+
+            payload = {
+                "comment": "Turn on KV cache offloading to disk",
+                "compute": {
+                    "kv_cache_offloading": {
+                        "cpu_memory": {
+                            "enabled": True
+                        },
+                        "disk": {
+                            "enabled": True
+                        }
+                    }
+                }
+            }
+            headers = {
+                "Authorization": f"Bearer {os.environ['FRIENDLIAI_API_KEY']}",
+                "Content-Type": "application/json",
+            }
+
+            response = requests.patch(url, json=payload, headers=headers)
+
+            print(response.text)
+        - lang: javascript
+          label: Turn on KV cache offloading to disk
+          source: |-
+            const options = {
+              method: 'PATCH',
+              headers: {
+                Authorization: `Bearer ${process.env.FRIENDLIAI_API_KEY}`,
+                'Content-Type': 'application/json',
+              },
+              body: JSON.stringify({
+              "comment": "Turn on KV cache offloading to disk",
+              "compute": {
+                "kv_cache_offloading": {
+                  "cpu_memory": {
+                    "enabled": true
+                  },
+                  "disk": {
+                    "enabled": true
+                  }
+                }
+              }
+            }),
+            };
+
+            fetch('https://api.friendli.ai/dedicated/v1/endpoints/{endpoint_id}', options)
+              .then((res) => res.json())
+              .then((res) => console.log(res))
+              .catch((err) => console.error(err));
+        - lang: go
+          label: Turn on KV cache offloading to disk
+          source: "package main\n\nimport (\n\t\"fmt\"\n\t\"io\"\n\t\"net/http\"\n\t\"os\"\n\t\"strings\"\n)\n\nfunc main() {\n\turl := \"https://api.friendli.ai/dedicated/v1/endpoints/{endpoint_id}\"\n\n\tpayload := strings.NewReader(`{\n  \"comment\": \"Turn on KV cache offloading to disk\",\n  \"compute\": {\n    \"kv_cache_offloading\": {\n      \"cpu_memory\": {\n        \"enabled\": true\n      },\n      \"disk\": {\n        \"enabled\": true\n      }\n    }\n  }\n}`)\n\n\treq, _ := http.NewRequest(\"PATCH\", url, payload)\n\n\treq.Header.Add(\"Authorization\", \"Bearer \"+os.Getenv(\"FRIENDLIAI_API_KEY\"))\n\treq.Header.Add(\"Content-Type\", \"application/json\")\n\n\tres, _ := http.DefaultClient.Do(req)\n\n\tdefer res.Body.Close()\n\tbody, _ := io.ReadAll(res.Body)\n\n\tfmt.Println(string(body))\n}"
         - lang: bash
           label: Change some engine settings
           source: |-
@@ -5937,6 +6057,11 @@ paths:
                         compute:
                           instance_type_id: TwD5AqnBSVN0
                           kv_cache_offloading: true
+                          kv_cache_offloading_details:
+                            cpu_memory:
+                              enabled: true
+                            disk:
+                              enabled: false
                         engine:
                           online_quantization: 8BIT
                           speculative_decoding:
@@ -6132,6 +6257,11 @@ paths:
                     compute:
                       instance_type_id: TwD5AqnBSVN0
                       kv_cache_offloading: true
+                      kv_cache_offloading_details:
+                        cpu_memory:
+                          enabled: true
+                        disk:
+                          enabled: false
                     engine:
                       online_quantization: 8BIT
                       speculative_decoding:
@@ -6176,6 +6306,11 @@ paths:
                     compute:
                       instance_type_id: TwD5AqnBSVN0
                       kv_cache_offloading: true
+                      kv_cache_offloading_details:
+                        cpu_memory:
+                          enabled: true
+                        disk:
+                          enabled: false
                     engine:
                       online_quantization: 8BIT
                       speculative_decoding:
@@ -10125,9 +10260,16 @@ components:
           title: Instance Type ID
           description: The ID of the compute instance type. For the types a project can use, call [`GET /dedicated/v1/instance-types`](/openapi/dedicated/v1/endpoint/list-computes).
         kv_cache_offloading:
-          type: boolean
+          anyOf:
+            - type: boolean
+            - $ref: '#/components/schemas/KvCacheOffloading'
           title: KV Cache Offloading
-          description: By default, Friendli Engine stores the KV cache in GPU memory. When you turn on KV cache offloading, it can also use other storage, such as CPU memory or disk. You get a larger cache, though replicas take longer to start.
+          description: |-
+            Friendli Engine stores the KV cache in GPU memory. When you turn on KV cache offloading, it can also use other storage. You get a larger cache, though replicas take longer to start.
+
+            - `true`: Turn on KV cache offloading and use CPU memory in addition to GPU memory.
+            - `false`: Turn off KV cache offloading and use only GPU memory.
+            - `object`: Turn on KV cache offloading and use CPU memory and, optionally, disk in addition to GPU memory.
           default: false
       additionalProperties: false
       type: object
@@ -10141,9 +10283,16 @@ components:
           title: Instance Type ID
           description: The ID of the compute instance type. For the types a project can use, call [`GET /dedicated/v1/instance-types`](/openapi/dedicated/v1/endpoint/list-computes). Changing to a type with a different `accelerator_type` is not supported yet.
         kv_cache_offloading:
-          type: boolean
+          anyOf:
+            - type: boolean
+            - $ref: '#/components/schemas/KvCacheOffloadingUpdate'
           title: KV Cache Offloading
-          description: By default, Friendli Engine stores the KV cache in GPU memory. When you turn on KV cache offloading, it can also use other storage, such as CPU memory or disk. You get a larger cache, though replicas take longer to start.
+          description: |-
+            Friendli Engine stores the KV cache in GPU memory. When you turn on KV cache offloading, it can also use other storage. You get a larger cache, though replicas take longer to start.
+
+            - `true`: Turn on KV cache offloading and use CPU memory in addition to GPU memory.
+            - `false`: Turn off KV cache offloading and use only GPU memory.
+            - `object`: Turn on KV cache offloading and use CPU memory and, optionally, disk in addition to GPU memory.
       additionalProperties: false
       type: object
       title: ComputeSettingsUpdate
@@ -10156,7 +10305,15 @@ components:
         kv_cache_offloading:
           type: boolean
           title: KV Cache Offloading
-          description: By default, Friendli Engine stores the KV cache in GPU memory. When you turn on KV cache offloading, it can also use other storage, such as CPU memory or disk. You get a larger cache, though replicas take longer to start.
+          description: |-
+            Friendli Engine stores the KV cache in GPU memory. When you turn on KV cache offloading, it can also use other storage. You get a larger cache, though replicas take longer to start.
+
+            - `true`: KV cache offloading is on, and Friendli Engine uses CPU memory and, if on, disk in addition to GPU memory.
+            - `false`: KV cache offloading is off, and Friendli Engine uses only GPU memory.
+        kv_cache_offloading_details:
+          $ref: '#/components/schemas/KvCacheOffloadingVersion'
+          title: KV Cache Offloading Details
+          description: If `kv_cache_offloading` is `true`, the storage Friendli Engine uses in addition to GPU memory.
       type: object
       required:
         - instance_type_id
@@ -11186,6 +11343,52 @@ components:
         - total
       title: CostResult
       description: Cost result for a single line item.
+    CpuMemoryOffloading:
+      oneOf:
+        - properties:
+            enabled:
+              type: boolean
+              enum:
+                - true
+              description: Turn on CPU memory storage.
+          type: object
+          required:
+            - enabled
+          title: 'On'
+        - properties:
+            enabled:
+              type: boolean
+              enum:
+                - false
+              description: Turn off CPU memory storage (same as turning off KV cache offloading).
+          type: object
+          required:
+            - enabled
+          title: 'Off'
+      title: CpuMemoryOffloading
+    CpuMemoryOffloadingVersion:
+      oneOf:
+        - properties:
+            enabled:
+              type: boolean
+              enum:
+                - true
+              description: CPU memory storage is on.
+          type: object
+          required:
+            - enabled
+          title: 'On'
+        - properties:
+            enabled:
+              type: boolean
+              enum:
+                - false
+              description: CPU memory storage is off.
+          type: object
+          required:
+            - enabled
+          title: 'Off'
+      title: CpuMemoryOffloadingVersion
     CreateDedicatedEndpointBody:
       properties:
         project_id:
@@ -11979,10 +12182,6 @@ components:
             The ID of the instance option.
 
             Available options:
-            - 1x NVIDIA A100 80GB: `ShbPuOs4tfGb`
-            - 2x NVIDIA A100 80GB: `mrAHuYt7T40o`
-            - 4x NVIDIA A100 80GB: `JkNob0NMdoF3`
-            - 8x NVIDIA A100 80GB: `sYH4kHmAcA5P`
             - 1x NVIDIA H100: `TwD5AqnBSVN0`
             - 2x NVIDIA H100: `zfTutSiLn0Hq`
             - 4x NVIDIA H100: `lfkRz5G48REc`
@@ -12444,10 +12643,6 @@ components:
             The ID of the instance option.
 
             Available options:
-            - 1x NVIDIA A100 80GB: `ShbPuOs4tfGb`
-            - 2x NVIDIA A100 80GB: `mrAHuYt7T40o`
-            - 4x NVIDIA A100 80GB: `JkNob0NMdoF3`
-            - 8x NVIDIA A100 80GB: `sYH4kHmAcA5P`
             - 1x NVIDIA H100: `TwD5AqnBSVN0`
             - 2x NVIDIA H100: `zfTutSiLn0Hq`
             - 4x NVIDIA H100: `lfkRz5G48REc`
@@ -13309,6 +13504,52 @@ components:
         Default sampling parameters applied when the request omits them.
 
         These are the resolved values used at inference time.
+    DiskOffloading:
+      oneOf:
+        - properties:
+            enabled:
+              type: boolean
+              enum:
+                - true
+              description: Turn on disk storage. You must also turn on CPU memory storage.
+          type: object
+          required:
+            - enabled
+          title: 'On'
+        - properties:
+            enabled:
+              type: boolean
+              enum:
+                - false
+              description: Turn off disk storage.
+          type: object
+          required:
+            - enabled
+          title: 'Off'
+      title: DiskOffloading
+    DiskOffloadingVersion:
+      oneOf:
+        - properties:
+            enabled:
+              type: boolean
+              enum:
+                - true
+              description: Disk storage is on.
+          type: object
+          required:
+            - enabled
+          title: 'On'
+        - properties:
+            enabled:
+              type: boolean
+              enum:
+                - false
+              description: Disk storage is off.
+          type: object
+          required:
+            - enabled
+          title: 'Off'
+      title: DiskOffloadingVersion
     EmbeddingObject:
       properties:
         index:
@@ -13901,13 +14142,53 @@ components:
         - reasoning_details
       title: InterleavedField
       description: Field name where interleaved reasoning content appears in the response.
+    KvCacheOffloading:
+      properties:
+        cpu_memory:
+          $ref: '#/components/schemas/CpuMemoryOffloading'
+          title: CPU Memory
+        disk:
+          $ref: '#/components/schemas/DiskOffloading'
+          title: Disk
+          default:
+            enabled: false
+      additionalProperties: false
+      type: object
+      required:
+        - cpu_memory
+      title: KvCacheOffloading
+    KvCacheOffloadingUpdate:
+      properties:
+        cpu_memory:
+          $ref: '#/components/schemas/CpuMemoryOffloading'
+          title: CPU Memory
+        disk:
+          $ref: '#/components/schemas/DiskOffloading'
+          title: Disk
+      additionalProperties: false
+      type: object
+      title: KvCacheOffloadingUpdate
+    KvCacheOffloadingVersion:
+      properties:
+        cpu_memory:
+          $ref: '#/components/schemas/CpuMemoryOffloadingVersion'
+          title: CPU Memory
+        disk:
+          $ref: '#/components/schemas/DiskOffloadingVersion'
+          title: Disk
+      type: object
+      required:
+        - cpu_memory
+        - disk
+      title: KvCacheOffloadingVersion
     LoggingSettings:
       properties:
         content:
           type: boolean
-          title: Content Logging
-          description: When enabled, the endpoint logs the contents of inference requests, and you can view them in the endpoint's logs. When disabled, the endpoint doesn't log them.
+          title: Input and Output Logging
+          description: Deprecated. Setting this to `true` returns `422`. If you have any questions, [contact us](mailto:support@friendli.ai).
           default: false
+          deprecated: true
       additionalProperties: false
       type: object
       title: LoggingSettings
@@ -13915,8 +14196,9 @@ components:
       properties:
         content:
           type: boolean
-          title: Content Logging
-          description: When enabled, the endpoint logs the contents of inference requests, and you can view them in the endpoint's logs. When disabled, the endpoint doesn't log them.
+          title: Input and Output Logging
+          description: Deprecated. Setting this to `true` returns `422`. If you have any questions, [contact us](mailto:support@friendli.ai).
+          deprecated: true
       additionalProperties: false
       type: object
       title: LoggingSettingsUpdate
@@ -13924,8 +14206,9 @@ components:
       properties:
         content:
           type: boolean
-          title: Content Logging
-          description: When enabled, the endpoint logs the contents of inference requests, and you can view them in the endpoint's logs. When disabled, the endpoint doesn't log them.
+          title: Input and Output Logging
+          description: Deprecated. Setting this to `true` returns `422`. If you have any questions, [contact us](mailto:support@friendli.ai).
+          deprecated: true
       type: object
       required:
         - content
@@ -18890,7 +19173,7 @@ components:
         Follows [JSON Merge Patch](https://www.rfc-editor.org/rfc/rfc7396): only the fields you send change, except:
 
         - `null`: rejected. To turn a setting off, send the field's off value.
-        - `oneOf` object, a discriminated union with `type` as its discriminator: send the whole object. It is replaced atomically.
+        - `oneOf` object, a discriminated union keyed by a field such as `type` or `enabled`: send the whole object. It is replaced atomically.
     UpdateDedicatedEndpointPolicyBody:
       properties:
         base_version_id:
@@ -18914,7 +19197,7 @@ components:
         Follows [JSON Merge Patch](https://www.rfc-editor.org/rfc/rfc7396): only the fields you send change, except:
 
         - `null`: rejected. To turn a setting off, send the field's off value.
-        - `oneOf` object, a discriminated union with `type` as its discriminator: send the whole object. It is replaced atomically.
+        - `oneOf` object, a discriminated union keyed by a field such as `type` or `enabled`: send the whole object. It is replaced atomically.
     UrlImageItem:
       properties:
         seed:
